@@ -7,7 +7,7 @@
     <title></title>
     <link rel="icon" id="site-favicon">
     <link rel="apple-touch-icon" id="site-touch-icon">
-    <link rel="stylesheet" href="css/style.css?v=20261124-polish2">
+    <link rel="stylesheet" href="css/style.css?v=20261220-live">
     <!-- Sinematik karanlık fantezi atmosferi için Google Fonts bağlantıları -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,14 +62,39 @@
             <div class="hero-layout container">
                 <div class="hero-content">
                     <span class="hero-kicker" data-i18n="hero_kicker"></span>
-                    <h1 class="hero-title" id="hero-game-title" lang="en"></h1>
+                    <div class="hero-brand-lockup">
+                        <img id="hero-logo" class="hero-logo-img" alt="" fetchpriority="high">
+                        <h1 class="hero-title sr-only" id="hero-game-title" lang="en"></h1>
+                    </div>
                     <p class="hero-description" data-i18n="hero_description"></p>
                     <div class="hero-actions">
                         <a id="steam-wishlist" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="steam_wishlist"></a>
+                        <a id="steam-demo" class="btn btn-gold" target="_blank" rel="noopener noreferrer" data-i18n="steam_demo"></a>
                         <a href="#characters" class="btn btn-secondary" data-i18n="hero_cta_characters"></a>
                     </div>
                     <a href="#features" class="hero-explore" data-i18n="hero_explore"></a>
                 </div>
+
+                <div class="trailer-card">
+                    <div class="trailer-card-top">
+                        <span data-i18n="trailer_eyebrow"></span>
+                        <span id="trailer-duration"></span>
+                    </div>
+                    <button id="trailer-trigger" class="trailer-trigger" type="button">
+                        <img id="trailer-poster" alt="" fetchpriority="high">
+                        <span class="play-orbit" aria-hidden="true">
+                            <span class="play-triangle"></span>
+                        </span>
+                        <span class="trailer-watch" data-i18n="trailer_watch"></span>
+                    </button>
+                    <div class="trailer-card-bottom">
+                        <span data-i18n="trailer_caption"></span>
+                        <span class="trailer-dot" aria-hidden="true"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="container hero-highlights-wrap">
+                <div id="hero-highlights" class="hero-highlights"></div>
             </div>
         </section>
 
@@ -136,6 +161,7 @@
                 </div>
                 <div class="cta-banner-actions">
                     <a id="cta-wishlist" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="cta_banner_wishlist"></a>
+                    <a id="cta-demo" class="btn btn-gold" target="_blank" rel="noopener noreferrer" data-i18n="cta_banner_demo"></a>
                 </div>
             </div>
         </section>
@@ -205,6 +231,6 @@
         <p id="media-error" hidden></p>
     </dialog>
 
-    <script src="js/main.js?v=20261124-polish2"></script>
+    <script src="js/main.js?v=20261220-live"></script>
 </body>
 </html>

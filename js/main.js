@@ -10,6 +10,8 @@ const AppState = {
     currentLang: null,
     selectedClassId: null,
     selectedSkillSlot: 'Q',
+    classFilter: 'all',
+    classSearch: '',
     triggerSkillCast: false,
     showOlderPatches: false,
     siteData: null,
@@ -77,10 +79,10 @@ function loadSavedLanguage() {
 
 async function loadAllData() {
     const [siteRes, langRes, patchesRes, charactersRes] = await Promise.all([
-        fetch('data/site.json?v=20261124-polish2', { cache: 'no-cache' }),
-        fetch('data/lang.json?v=20261124-polish2', { cache: 'no-cache' }),
-        fetch('data/patches.json?v=20261124-polish2', { cache: 'no-cache' }),
-        fetch('data/characters.json?v=20261124-polish2', { cache: 'no-cache' })
+        fetch('data/site.json?v=20261220-live', { cache: 'no-cache' }),
+        fetch('data/lang.json?v=20261220-live', { cache: 'no-cache' }),
+        fetch('data/patches.json?v=20261220-live', { cache: 'no-cache' }),
+        fetch('data/characters.json?v=20261220-live', { cache: 'no-cache' })
     ]);
 
     if (!siteRes.ok || !langRes.ok || !patchesRes.ok || !charactersRes.ok) {
@@ -134,6 +136,7 @@ function renderInterface() {
     updateLanguageButton();
     renderStaticI18nTexts();
     renderSiteMetadata();
+    renderHeroHighlights();
     renderFeatures();
     renderMedia();
     renderClasses();
@@ -142,6 +145,36 @@ function renderInterface() {
     renderSocialLinks();
     // Dil değişiminde yeniden çizilen kartlar da giriş animasyonuna dahil edilir.
     if (typeof refreshReveals === 'function') refreshReveals();
+}
+
+/**
+ * Hero altındaki 4'lü oyun özet rozetlerini site.json'dan güvenli DOM ile çizer
+ */
+function renderHeroHighlights() {
+    const container = document.getElementById('hero-highlights');
+    const items = AppState.siteData?.heroHighlights;
+    if (!container || !Array.isArray(items)) return;
+
+    clearElement(container);
+    const { currentLang, langData } = AppState;
+
+    items.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'hero-highlight-item';
+
+        const valEl = document.createElement('strong');
+        valEl.className = 'hero-highlight-value';
+        valEl.textContent = item.valueKey
+            ? (langData[item.valueKey]?.[currentLang] || '')
+            : (item.value || '');
+
+        const lblEl = document.createElement('span');
+        lblEl.className = 'hero-highlight-label';
+        lblEl.textContent = langData[item.labelKey]?.[currentLang] || '';
+
+        card.append(valEl, lblEl);
+        container.appendChild(card);
+    });
 }
 
 function updateLanguageButton() {
@@ -198,23 +231,153 @@ function renderSiteMetadata() {
 }
 
 /**
+ * Filtre ve arama metnine göre görünen sınıfları döndürür
+ */
+function getFilteredClasses() {
+    const all = AppState.charactersData || [];
+    const filter = AppState.classFilter || 'all';
+    const q = (AppState.classSearch || '').trim().toLowerCase();
+    const lang = AppState.currentLang || 'tr';
+
+    return all.filter(cls => {
+        if (filter === 'demo' && !cls.isAvailableInDemo) return false;
+        if (filter !== 'all' && filter !== 'demo' && cls.role !== filter) return false;
+        if (!q) return true;
+
+        const nameTr = (cls.name?.tr || '').toLowerCase();
+        const nameEn = (cls.name?.en || '').toLowerCase();
+        const desc = (cls.description?.[lang] || '').toLowerCase();
+        if (nameTr.includes(q) || nameEn.includes(q) || desc.includes(q)) return true;
+
+        const passiveName = (cls.passive?.name?.[lang] || '').toLowerCase();
+        if (passiveName.includes(q)) return true;
+        if (Array.isArray(cls.skills)) {
+            return cls.skills.some(s => (s.name?.[lang] || '').toLowerCase().includes(q));
+        }
+        return false;
+    });
+}
+
+/**
  * Sınıfları ve Yetenek Vitrinini Güvenli DOM ile Çizer (innerHTML YOKTUR)
+ * Arama kutusu odak kaybı yaşamaması için araç çubuğu korunup dinamik sahne güncellenir.
  */
 function renderClasses() {
     const container = document.getElementById('characters-container');
     if (!container || !AppState.charactersData || AppState.charactersData.length === 0) return;
 
-    const previousScroll = container.querySelector('.class-selector-bar')?.scrollLeft || 0;
-    clearElement(container);
+    const { currentLang, langData, siteData } = AppState;
 
-    const { currentLang, langData, selectedClassId } = AppState;
-    const currentClass = AppState.charactersData.find(c => c.id === selectedClassId) || AppState.charactersData[0];
+    // 0. Araç Çubuğu İskeleti (Arama + Rol Filtreleri + Sayaç) — tek sefer kurulur, dilde metinleri yenilenir
+    let toolbar = container.querySelector('.class-toolbar');
+    let stage = container.querySelector('.class-dynamic-stage');
+    if (!toolbar || !stage) {
+        clearElement(container);
+        toolbar = document.createElement('div');
+        toolbar.className = 'class-toolbar';
 
-    // 1. Üst Sınıf Seçim Butonları (Grid / Bar)
+        const searchWrap = document.createElement('div');
+        searchWrap.className = 'class-search-wrap';
+
+        const searchInput = document.createElement('input');
+        searchInput.type = 'search';
+        searchInput.className = 'class-search-input';
+        searchInput.id = 'class-search-input';
+        searchInput.autocomplete = 'off';
+        searchInput.addEventListener('input', e => {
+            AppState.classSearch = e.target.value;
+            renderClassStage();
+        });
+        searchWrap.appendChild(searchInput);
+
+        const countMeta = document.createElement('span');
+        countMeta.className = 'class-count-meta';
+        countMeta.id = 'class-count-meta';
+        searchWrap.appendChild(countMeta);
+
+        const filterPills = document.createElement('div');
+        filterPills.className = 'class-filter-pills';
+        filterPills.id = 'class-filter-pills';
+
+        toolbar.append(searchWrap, filterPills);
+
+        stage = document.createElement('div');
+        stage.className = 'class-dynamic-stage';
+        stage.id = 'class-dynamic-stage';
+
+        container.append(toolbar, stage);
+    }
+
+    // Araç çubuğu metin ve filtre butonlarını güncel dilde yenile
+    const searchInput = toolbar.querySelector('#class-search-input');
+    if (searchInput) {
+        searchInput.placeholder = langData.class_search_placeholder?.[currentLang] || '';
+        searchInput.setAttribute('aria-label', langData.class_search_aria?.[currentLang] || '');
+        if (searchInput.value !== AppState.classSearch) searchInput.value = AppState.classSearch;
+    }
+
+    const filterPills = toolbar.querySelector('#class-filter-pills');
+    if (filterPills) {
+        clearElement(filterPills);
+        const filters = siteData?.classFilters || [];
+        filters.forEach(flt => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = `class-filter-btn ${AppState.classFilter === flt.id ? 'active' : ''}${flt.id === 'demo' ? ' is-demo-filter' : ''}`;
+            btn.setAttribute('aria-pressed', String(AppState.classFilter === flt.id));
+            btn.textContent = langData[flt.labelKey]?.[currentLang] || flt.id;
+            btn.addEventListener('click', () => {
+                AppState.classFilter = flt.id;
+                renderClasses();
+            });
+            filterPills.appendChild(btn);
+        });
+    }
+
+    renderClassStage();
+}
+
+function renderClassStage() {
+    const stage = document.getElementById('class-dynamic-stage');
+    if (!stage) return;
+
+    const { currentLang, langData } = AppState;
+    const allCount = AppState.charactersData.length;
+    const filtered = getFilteredClasses();
+
+    const countMeta = document.getElementById('class-count-meta');
+    if (countMeta) {
+        const tpl = langData.class_count_label?.[currentLang] || '{shown} / {total}';
+        countMeta.textContent = tpl
+            .replace('{shown}', String(filtered.length))
+            .replace('{total}', String(allCount));
+    }
+
+    const previousScroll = stage.querySelector('.class-selector-bar')?.scrollLeft || 0;
+    clearElement(stage);
+
+    if (filtered.length === 0) {
+        const emptyBox = document.createElement('div');
+        emptyBox.className = 'class-empty-card';
+        const emptyText = document.createElement('p');
+        emptyText.textContent = langData.class_empty_state?.[currentLang] || '';
+        emptyBox.appendChild(emptyText);
+        stage.appendChild(emptyBox);
+        return;
+    }
+
+    let currentClass = filtered.find(c => c.id === AppState.selectedClassId);
+    if (!currentClass) {
+        currentClass = filtered[0];
+        AppState.selectedClassId = currentClass.id;
+        AppState.selectedSkillSlot = 'Q';
+    }
+
+    // 1. Üst Sınıf Seçim Butonları (Bar)
     const selectorBar = document.createElement('div');
     selectorBar.className = 'class-selector-bar';
 
-    AppState.charactersData.forEach(cls => {
+    filtered.forEach(cls => {
         const tabBtn = document.createElement('button');
         tabBtn.className = `class-tab-btn ${cls.id === currentClass.id ? 'active' : ''}`;
         tabBtn.type = 'button';
@@ -225,6 +388,7 @@ function renderClasses() {
             iconImg.className = 'class-tab-icon';
             iconImg.src = cls.icon;
             iconImg.alt = cls.name[currentLang] || cls.id;
+            iconImg.loading = 'lazy';
             tabBtn.appendChild(iconImg);
         }
 
@@ -236,13 +400,13 @@ function renderClasses() {
         tabBtn.addEventListener('click', () => {
             AppState.selectedClassId = cls.id;
             AppState.selectedSkillSlot = 'Q';
-            renderClasses();
+            renderClassStage();
         });
 
         selectorBar.appendChild(tabBtn);
     });
 
-    container.appendChild(selectorBar);
+    stage.appendChild(selectorBar);
     selectorBar.scrollLeft = previousScroll;
 
     // 2. Seçili Sınıfın Sinematik Vitrin Alanı
@@ -278,12 +442,24 @@ function renderClasses() {
     classNameEl.className = 'class-title-text';
     classNameEl.textContent = currentClass.name[currentLang];
 
+    const badgesRow = document.createElement('div');
+    badgesRow.className = 'class-badges-row';
+
+    const roleKey = `role_${currentClass.role || 'hybrid'}`;
     const classBadge = document.createElement('span');
     classBadge.className = 'class-role-badge';
-    classBadge.textContent = langData.class_badge[currentLang];
+    classBadge.textContent = langData[roleKey]?.[currentLang] || langData.class_badge[currentLang];
+    badgesRow.appendChild(classBadge);
+
+    if (currentClass.isAvailableInDemo && langData.class_demo_badge?.[currentLang]) {
+        const demoPill = document.createElement('span');
+        demoPill.className = 'class-demo-pill';
+        demoPill.textContent = langData.class_demo_badge[currentLang];
+        badgesRow.appendChild(demoPill);
+    }
 
     titleWrap.appendChild(classNameEl);
-    titleWrap.appendChild(classBadge);
+    titleWrap.appendChild(badgesRow);
     classHeader.appendChild(titleWrap);
     leftPanel.appendChild(classHeader);
 
@@ -492,7 +668,7 @@ function renderClasses() {
     rightPanel.appendChild(scalingNote);
 
     showcase.appendChild(rightPanel);
-    container.appendChild(showcase);
+    stage.appendChild(showcase);
 
     // Stat çubuklarını ve sayılarını görünür olduğunda sıfırdan hedefe doldur
     triggerOrObserveClassStats(showcase);
@@ -640,8 +816,26 @@ function renderMedia() {
     document.getElementById('site-favicon').href = siteData.branding.favicon;
     document.getElementById('site-touch-icon').href = siteData.branding.touchIcon;
     document.getElementById('hero-image').src = media.heroImage;
+    const heroLogo = document.getElementById('hero-logo');
+    const heroTitle = document.getElementById('hero-game-title');
+    if (heroLogo && media.heroLogo) {
+        heroLogo.src = media.heroLogo;
+        heroLogo.alt = siteData.gameTitle;
+        heroLogo.onerror = () => {
+            heroLogo.hidden = true;
+            if (heroTitle) heroTitle.classList.remove('sr-only');
+        };
+    } else if (heroTitle) {
+        heroTitle.classList.remove('sr-only');
+    }
     // Aynı oyun görseli sayfa boyunca sabit arka plan olarak da kullanılır (CSS değişkeni).
     document.documentElement.style.setProperty('--page-bg-image', 'url(' + new URL(media.heroImage, document.baseURI).href + ')');
+    if (media.loreBackground) {
+        document.documentElement.style.setProperty('--lore-bg-image', 'url(' + new URL(media.loreBackground, document.baseURI).href + ')');
+    }
+    if (media.ctaBackground) {
+        document.documentElement.style.setProperty('--cta-bg-image', 'url(' + new URL(media.ctaBackground, document.baseURI).href + ')');
+    }
     const trailerPoster = document.getElementById('trailer-poster');
     if (trailerPoster) trailerPoster.src = media.poster;
     const trailerDuration = document.getElementById('trailer-duration');
@@ -784,6 +978,34 @@ function renderFeatures() {
         card.append(mediaWrap, content);
         container.appendChild(card);
     });
+
+    observeFeatureVideos(container);
+}
+
+let featureVideoObserver = null;
+function observeFeatureVideos(container) {
+    if (featureVideoObserver) {
+        featureVideoObserver.disconnect();
+        featureVideoObserver = null;
+    }
+    const videos = container.querySelectorAll('.feature-video');
+    if (!videos.length) return;
+    if (FxState.reducedMotion) {
+        videos.forEach(v => { v.autoplay = false; v.pause(); });
+        return;
+    }
+    if (!('IntersectionObserver' in window)) return;
+    featureVideoObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            const v = entry.target;
+            if (entry.isIntersecting) {
+                v.play().catch(() => {});
+            } else if (!v.paused) {
+                v.pause();
+            }
+        });
+    }, { rootMargin: '120px 0px' });
+    videos.forEach(v => featureVideoObserver.observe(v));
 }
 
 /**
@@ -879,7 +1101,7 @@ const FxState = {
 };
 
 // Kartlar ve bölüm başlıkları scroll ile görünür olur (selector -> stagger grubu).
-const REVEAL_SELECTORS = '.section-header, .media-heading, .feature-card, .gallery-card, .class-selector-bar, .class-showcase, .lore-card, .cta-banner-inner, .requirements-card, .patch-card, .contact-card';
+const REVEAL_SELECTORS = '.section-header, .media-heading, .feature-card, .gallery-card, .class-toolbar, .class-showcase, .lore-card, .cta-banner-inner, .requirements-card, .patch-card, .contact-card';
 const TILT_SELECTORS = '.feature-card, .gallery-card, .requirements-card';
 
 function setupVisualEffects() {
@@ -1064,12 +1286,17 @@ function setupRandomBackground() {
     const media = AppState.siteData?.media;
     if (!media || document.querySelector('.page-bg')) return;
 
-    // Arka plan havuzuna yalnızca metin/arayüz içermeyen atmosferik sahneleri dahil et
-    const pool = [media.heroImage];
-    if (Array.isArray(media.gallery)) {
-        media.gallery.forEach((item, idx) => {
-            if (idx >= 1 && idx <= 3) pool.push(item.full);
-        });
+    // Arka plan havuzu: site.json > media.atmosphericBackgrounds tanımlıysa doğrudan onu kullan
+    let pool = [];
+    if (Array.isArray(media.atmosphericBackgrounds) && media.atmosphericBackgrounds.length > 0) {
+        pool = media.atmosphericBackgrounds.slice();
+    } else {
+        pool = [media.heroImage];
+        if (Array.isArray(media.gallery)) {
+            media.gallery.forEach((item, idx) => {
+                if (idx >= 1 && idx <= 3) pool.push(item.full);
+            });
+        }
     }
     BgState.pool = pool.map(src => new URL(src, document.baseURI).href);
     if (BgState.pool.length < 2) return;

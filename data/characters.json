@@ -82,7 +82,9 @@
         "en": "Spell Power is increased by 10% to 50% scaling with Level.\nAll enemies hit by abilities suffer 1% of their Maximum Health as True Damage every second for 3 seconds. This true damage cannot critically strike.\nDuring Demon Ascendance, this true damage increases to 3% per second (9% total)."
       },
       "icon": "img/icons/skills/abyssal-pyromancer_p.png"
-    }
+    },
+    "role": "caster",
+    "isAvailableInDemo": false
   },
   {
     "id": "astral-sovereign",
@@ -167,7 +169,9 @@
         "en": "Dealing damage with Starbrand, Constellation Collapse or Heavenfall grants one stack per cast. Maximum 3 stacks; each adds 3% spell damage. A new stack refreshes all stacks for 8 seconds."
       },
       "icon": "img/icons/skills/astral-sovereign_p.png"
-    }
+    },
+    "role": "caster",
+    "isAvailableInDemo": false
   },
   {
     "id": "bloodreaper",
@@ -252,7 +256,9 @@
         "en": "Slain enemies leave behind a Blood Orb (critical strikes have a 25% chance to drop an orb). Stepping on an orb restores 2% of maximum health and 3% of maximum mana, and grants 15% Movement Speed for 2 seconds."
       },
       "icon": "img/icons/skills/bloodreaper_p.png"
-    }
+    },
+    "role": "melee",
+    "isAvailableInDemo": false
   },
   {
     "id": "dreamslasher",
@@ -337,7 +343,9 @@
         "en": "Active hits apply Dream Seals lasting 8s. At 4 seals, enemies sleep for 2s and take +30% more damage. Damage awakens them, causing a 3m burst dealing scaling True Damage to nearby enemies and adding seals."
       },
       "icon": "img/icons/skills/dreamslasher_p.png"
-    }
+    },
+    "role": "assassin",
+    "isAvailableInDemo": false
   },
   {
     "id": "frostbreaker",
@@ -422,7 +430,9 @@
         "en": "Gain 15% damage reduction on your own plate. Stand on it for a total of 2 seconds or land 2 basic attacks on enemies standing on it to compress it. Compressed plates deal 50% more fracture damage."
       },
       "icon": "img/icons/skills/frostbreaker_p.png"
-    }
+    },
+    "role": "bruiser",
+    "isAvailableInDemo": false
   },
   {
     "id": "hexgunner",
@@ -507,7 +517,9 @@
         "en": "Your revolver holds 6 rounds . Basic attacks and Deadeye Piercer (Q) advance the cylinder. The 6th Chamber shot detonates on impact for 70% bonus AoE Physical Damage (scaling) and shatters 20% Armor for 4s."
       },
       "icon": "img/icons/skills/hexgunner_p.png"
-    }
+    },
+    "role": "ranged",
+    "isAvailableInDemo": false
   },
   {
     "id": "soulwarden",
@@ -592,7 +604,9 @@
         "en": "When dealing damage to an enemy, drain souls to refill 10–50% of your Max Vigor and grant +1 Resolve stack. (Cooldown: 7–3s).\nResolve stacks empower Resolute Shield."
       },
       "icon": "img/icons/skills/soulwarden_p.png"
-    }
+    },
+    "role": "melee",
+    "isAvailableInDemo": true
   },
   {
     "id": "starforger",
@@ -677,7 +691,9 @@
         "en": "Every 2nd basic attack impales a Starblade into the ground for 12 seconds, dealing scaling (45% of attack damage) physical damage around it. Up to 8 blades can exist at once; each active blade increases your skill damage by 4% (up to 32%)."
       },
       "icon": "img/icons/skills/starforger_p.png"
-    }
+    },
+    "role": "hybrid",
+    "isAvailableInDemo": false
   },
   {
     "id": "stormbinder",
@@ -762,7 +778,9 @@
         "en": "Your basic attacks deal no damage. Send an electric orb to your target within 25 units and each enemy within 8 units of it. On arrival, enemies take 20% more damage for 6 seconds. Reapplication refreshes duration; does not stack."
       },
       "icon": "img/icons/skills/stormbinder_p.png"
-    }
+    },
+    "role": "caster",
+    "isAvailableInDemo": false
   },
   {
     "id": "tempestblade",
@@ -847,7 +865,9 @@
         "en": "After E, your first basic attack that hits within 4 seconds triggers a delayed ghost cut dealing physical damage equal to 60% of attack damage."
       },
       "icon": "img/icons/skills/tempestblade_p.png"
-    }
+    },
+    "role": "melee",
+    "isAvailableInDemo": false
   },
   {
     "id": "tidecaller",
@@ -932,7 +952,9 @@
         "en": "Skills and Basic Attacks apply Drenched stacks (up to 4). At 4 stacks, the water erupts: dealing scaling (+2–6 + 0.004 × Ability Power% Max HP) Magic Damage, Stunning for 0.75s, reducing Riptide Surge (E) cooldown by 1.5s, and granting Tidecaller +15% Movement Speed for 3s."
       },
       "icon": "img/icons/skills/tidecaller_p.png"
-    }
+    },
+    "role": "caster",
+    "isAvailableInDemo": false
   },
   {
     "id": "voidlord",
@@ -1017,7 +1039,9 @@
         "en": "Each enemy slain by your attacks restores 2% of maximum mana. Damaging 3 different enemies with one ability restores 3% of maximum health, once per cast."
       },
       "icon": "img/icons/skills/voidlord_p.png"
-    }
+    },
+    "role": "caster",
+    "isAvailableInDemo": false
   },
   {
     "id": "voidwyrm",
@@ -1102,7 +1126,9 @@
         "en": "Each active Hydra grants you +8% Movement Speed and +5% Cooldown Reduction. Basic attacks mark enemies, commanding all Hydras to focus fire on the marked target. Summoning a 3rd Hydra overloads the oldest, detonating it to deal area damage and knock back nearby foes."
       },
       "icon": "img/icons/skills/voidwyrm_p.png"
-    }
+    },
+    "role": "caster",
+    "isAvailableInDemo": false
   },
   {
     "id": "wraithlord",
@@ -1187,7 +1213,9 @@
         "en": "Your basic attacks are ranged and siphon life from up to 7 enemies, dealing scaling Magic Damage. Bounced attacks slow targets by 20% for 3s and increase their damage taken by 20% for 3s. Has a chance to drop Soul Shards."
       },
       "icon": "img/icons/skills/wraithlord_p.png"
-    }
+    },
+    "role": "caster",
+    "isAvailableInDemo": true
   },
   {
     "id": "void-harvester",
@@ -1272,7 +1300,9 @@
         "en": "Abilities and basic attacks generate 1 Void Rift stack (Max 5). Each stack increases damage by 6%. When health falls below 35%, Void Surge triggers: Attack and casting speed increases by 20%."
       },
       "icon": "img/icons/skills/void-harvester_p.png"
-    }
+    },
+    "role": "hybrid",
+    "isAvailableInDemo": false
   },
   {
     "id": "shadowblade",
@@ -1357,7 +1387,9 @@
         "en": "Skill hits and every third basic attack apply a Shadow Mark. Hitting with a different skill or killing the target detonates it for area damage, reduces all active cooldowns by 1 second, restores 8 mana and grants an orbiting blade, up to 4."
       },
       "icon": "img/icons/skills/shadowblade_p.png"
-    }
+    },
+    "role": "assassin",
+    "isAvailableInDemo": true
   },
   {
     "id": "chakram-weaver",
@@ -1442,7 +1474,9 @@
         "en": "Catching each returning chakram reduces all active cooldowns by 1 second, restores 8 mana and grants an orbiting chakram for 10 seconds. Up to 4 orbiting blades slice nearby enemies. Basic-attack chakrams ricochet between enemies and return to you."
       },
       "icon": "img/icons/skills/chakram-weaver_p.png"
-    }
+    },
+    "role": "hybrid",
+    "isAvailableInDemo": false
   },
   {
     "id": "plasmancer",
@@ -1527,7 +1561,9 @@
         "en": "Critical strikes have a 35% chance to drop Crackling Energy; kills always drop it. Collected energy zaps 3 enemies, restores 4 mana and grants Static Charge for 8 seconds. Each stack adds 3% critical chance, up to 10 stacks. Energy bolts cannot generate more energy."
       },
       "icon": "img/icons/skills/plasmancer_p.png"
-    }
+    },
+    "role": "caster",
+    "isAvailableInDemo": false
   },
   {
     "id": "dawn-seraph",
@@ -1612,7 +1648,9 @@
         "en": "While gliding over plasma flame waves you slide without friction. Movement speed increases by 35% while gliding, and you are protected from enemy damage (I-frames) for as long as you keep moving. The protection ends the moment you stop."
       },
       "icon": "img/icons/skills/dawn-seraph_p.png"
-    }
+    },
+    "role": "caster",
+    "isAvailableInDemo": false
   },
   {
     "id": "necromancer",
@@ -1697,7 +1735,9 @@
         "en": "Slain enemies leave consumable Remnants on the ground. Critical strikes drop Crimson Orbs that restore health when collected and build stacks that empower your blood spells."
       },
       "icon": "img/icons/skills/necromancer_p.png"
-    }
+    },
+    "role": "caster",
+    "isAvailableInDemo": false
   },
   {
     "id": "paladin",
@@ -1782,7 +1822,9 @@
         "en": "Casting abilities and landing your 3rd combo hit grant Oath Stacks that provide damage reduction and attack speed. At max stacks, a Golden Echo erupts for scaling Magic Damage, detonating nearby Suncrest Brands, reducing Sovereign Ascendance's cooldown, and restoring Divine Power."
       },
       "icon": "img/icons/skills/paladin_p.png"
-    }
+    },
+    "role": "bruiser",
+    "isAvailableInDemo": false
   },
   {
     "id": "eclipse-envoy",
@@ -1867,7 +1909,9 @@
         "en": "Abilities and Radiant Echo bolts build Verdict stacks on enemies. Standard foes falling below the stack-scaled threshold are executed and restore mana, while elites and bosses burst at max stacks for scaling Magic Damage plus missing-health bonus damage. After casting a skill, your next basic attack fires extra light bolts."
       },
       "icon": "img/icons/skills/eclipse-envoy_p.png"
-    }
+    },
+    "role": "caster",
+    "isAvailableInDemo": false
   },
   {
     "id": "pyrefall",
@@ -1952,7 +1996,9 @@
         "en": "For every threshold of Ember spent, a Flaming Sword crashes from the sky for area damage and ignites the ground. Enemies slain on Burning Ground grant bonus Ember and summon another sword."
       },
       "icon": "img/icons/skills/pyrefall_p.png"
-    }
+    },
+    "role": "bruiser",
+    "isAvailableInDemo": false
   },
   {
     "id": "cairnlord",
@@ -2037,7 +2083,9 @@
         "en": "Every skill hit grants a shield scaling with your maximum health along with a brief burst of movement speed."
       },
       "icon": "img/icons/skills/cairnlord_p.png"
-    }
+    },
+    "role": "bruiser",
+    "isAvailableInDemo": false
   },
   {
     "id": "riftduelist",
@@ -2122,7 +2170,9 @@
         "en": "Landing hits with different consecutive skills builds Tempo stacks that grant bonus movement speed. Reaching max stacks significantly reduces Execution Line's remaining cooldown."
       },
       "icon": "img/icons/skills/riftduelist_p.png"
-    }
+    },
+    "role": "assassin",
+    "isAvailableInDemo": false
   },
   {
     "id": "voidstalker",
@@ -2207,7 +2257,9 @@
         "en": "Skill hits apply Hunt Marks. At max marks, the mark bursts for scaling Magic Damage and grants bonus movement speed for 2 seconds."
       },
       "icon": "img/icons/skills/voidstalker_p.png"
-    }
+    },
+    "role": "ranged",
+    "isAvailableInDemo": false
   },
   {
     "id": "spirecaller",
@@ -2292,7 +2344,9 @@
         "en": "Basic attacks and skills build Spire Seals. At five seals, Closing Spire Cage triggers to pull nearby foes inward, deal scaling Physical Damage, and restore Focus."
       },
       "icon": "img/icons/skills/spirecaller_p.png"
-    }
+    },
+    "role": "hybrid",
+    "isAvailableInDemo": false
   },
   {
     "id": "abyssal-deep",
@@ -2377,7 +2431,9 @@
         "en": "Each active ability summons an Echo Tentacle gliding at your feet. Your next basic attack consumes all stacks to erupt extra tentacles for scaling Magic Damage while restoring Mana."
       },
       "icon": "img/icons/skills/abyssal-deep_p.png"
-    }
+    },
+    "role": "hybrid",
+    "isAvailableInDemo": false
   },
   {
     "id": "druid",
@@ -2462,7 +2518,9 @@
         "en": "Each form builds its own mastery (up to 5 stacks): Human gains attack and move speed, Wolf gains entry Crit Chance and Savage Awakening, and Bear gains Damage Reduction and Earthen Armor. Reverting via R Finisher restores Divine Power."
       },
       "icon": "img/icons/skills/druid_p.png"
-    }
+    },
+    "role": "hybrid",
+    "isAvailableInDemo": true
   },
   {
     "id": "dragonlord",
@@ -2547,7 +2605,9 @@
         "en": "All attacks and skills scorch foes with Magic Damage over time and stack Wyrmfire Pulse for movement speed and damage. Spending Fury and slaying scorched enemies lower Draconic Ascension's cooldown; Dragon Form deals bonus damage to scorched foes and leeches health."
       },
       "icon": "img/icons/skills/dragonlord_p.png"
-    }
+    },
+    "role": "bruiser",
+    "isAvailableInDemo": true
   },
   {
     "id": "luminarch",
@@ -2632,6 +2692,1052 @@
         "en": "Casting Q (Fire), W (Frost), and E (Aether) grants unique elemental seals. Completing all 3 seals triggers an automatic prismatic detonation.\nSanctum: Deals area Magic Damage while granting a shield and Mana.\nEmpyrean: Deals a guaranteed critical detonation and refunds Q/W/E cooldowns."
       },
       "icon": "img/icons/skills/luminarch_p.png"
+    },
+    "role": "caster",
+    "isAvailableInDemo": false
+  },
+  {
+    "id": "abyssal-reaper",
+    "sourceClassId": "class_abyssalreaper",
+    "role": "caster",
+    "isAvailableInDemo": false,
+    "name": {
+      "tr": "Abyssal Reaper",
+      "en": "Abyssal Reaper"
+    },
+    "description": {
+      "tr": "Hiçliğin karanlığından yükselen, devasa tırpan vuruşlarıyla ruhları hasat eden acımasız bir infazcı.",
+      "en": "A fearsome reaper emerging from the void abyss to harvest souls with unrelenting scythe sweeps."
+    },
+    "icon": "img/icons/classes/abyssal-reaper.png",
+    "stats": {
+      "health": 0,
+      "mana": 0,
+      "damage": 0,
+      "armor": 0,
+      "magicResist": 0,
+      "abilityPower": 0,
+      "critChance": 0,
+      "cooldownReduction": 0
+    },
+    "skills": [
+      {
+        "slot": "Q",
+        "name": {
+          "tr": "Biçici Tırpan",
+          "en": "Reaping Scythe"
+        },
+        "description": {
+          "tr": "Tırpanını konik bir alana savurarak isabet alan tüm düşmanlara ölçeklenen Büyü Hasarı verir.",
+          "en": "Swings a scythe in a cone, dealing scaling Magic Damage to all enemies hit."
+        },
+        "icon": "img/icons/skills/abyssal-reaper_q.png"
+      },
+      {
+        "slot": "W",
+        "name": {
+          "tr": "Hiçlik Pençesi",
+          "en": "Void Grasp"
+        },
+        "description": {
+          "tr": "Anında eksik Canının %15'ini iyileştirir, eksik Mananın %15'ini yeniler ve Yetenek Gücüne bağlı olarak geçici Hasar Azaltma kazanırsın.",
+          "en": "Instantly heals for 15% of missing Health, restores 15% of missing Mana, and grants temporary Damage Reduction scaling with Ability Power."
+        },
+        "icon": "img/icons/skills/abyssal-reaper_w.png"
+      },
+      {
+        "slot": "E",
+        "name": {
+          "tr": "Gölge Adımı",
+          "en": "Shadow Step"
+        },
+        "description": {
+          "tr": "Kısa bir mesafe atılır ve tüm kitle kontrol etkilerinden arınırsın. Kısa süreliğine yüksek Kritik Şans ve Kritik Hasar kazanır, karşılığında Hareket ve Saldırı Hızı kaybedersin.",
+          "en": "Dashes a short distance, cleansing all crowd control. Briefly grants bonus Critical Strike Chance and Critical Damage in exchange for reduced Move and Attack Speed."
+        },
+        "icon": "img/icons/skills/abyssal-reaper_e.png"
+      },
+      {
+        "slot": "R",
+        "name": {
+          "tr": "Son Hasat",
+          "en": "Final Harvest"
+        },
+        "description": {
+          "tr": "Tüm Uçurum Yankısı yüklerini tüketir. 3 saniye boyunca düşmanlara her saniye ölçeklenen Büyü Hasarı vuran ve tüketilen yük başına güçlenen bir gölge bulutu çağırır.",
+          "en": "Consumes all Abyssal Echo stacks. Summons a shadow cloud for 3 seconds that deals scaling Magic Damage per second, amplified by every stack consumed."
+        },
+        "icon": "img/icons/skills/abyssal-reaper_r.png"
+      }
+    ],
+    "passive": {
+      "slot": "P",
+      "name": {
+        "tr": "Ruh Yankısı",
+        "en": "Soul Echo"
+      },
+      "description": {
+        "tr": "Bir yetenek kullanmak geçici bir Uçurum Yankısı yükü kazandırır (en fazla 6 yük). Her yük Hareket Hızı, Toplam Hasar ve Maksimum Mana artışı sağlar. 6 yükte yakındaki düşmanlara hasar veren bir gölge aurası ortaya çıkar; belirli süre yetenek kullanılmazsa yükler sıfırlanır.",
+        "en": "Using an ability grants a temporary stack of Abyssal Echo (up to 6 stacks). Each stack increases Move Speed, Total Damage, and Max Mana. At 6 stacks, unleashes a shadow aura that damages nearby enemies; stacks reset if no ability is cast for a while."
+      },
+      "icon": "img/icons/skills/abyssal-reaper_p.png"
+    }
+  },
+  {
+    "id": "ashmist",
+    "sourceClassId": "class_ashmist",
+    "role": "hybrid",
+    "isAvailableInDemo": false,
+    "name": {
+      "tr": "Kül Hayaleti",
+      "en": "Ashmist"
+    },
+    "description": {
+      "tr": "Kurulum gerektirmeyen, geniş sis, kor ve hiçlik alanlarıyla düşman gruplarını hızla temizleyen bir büyü biçicisi. Sürekli yenilenen Kor kaynağıyla kesintisiz akış sunar.",
+      "en": "A zero-setup, high-speed spell reaper blending wide mist, ember, and void AoEs with effortless passive Ember regeneration."
+    },
+    "icon": "img/icons/classes/ashmist.png",
+    "stats": {
+      "health": 0,
+      "mana": 0,
+      "damage": 0,
+      "armor": 0,
+      "magicResist": 0,
+      "abilityPower": 0,
+      "critChance": 0,
+      "cooldownReduction": 0
+    },
+    "skills": [
+      {
+        "slot": "Q",
+        "name": {
+          "tr": "Erimiş Kor Dalgası",
+          "en": "Molten Ember Surge"
+        },
+        "description": {
+          "tr": "İmleç yönüne geniş bir alev-sis dalgası göndererek yolundaki tüm düşmanlara ölçeklenen Büyü Hasarı verir. 2 veya daha fazla düşmana değerse ek bir kor patlaması tetikler.",
+          "en": "Sends a wide molten wave toward the cursor, dealing scaling Magic Damage to all enemies in its path. Hitting 2 or more enemies triggers a bonus cinder blast."
+        },
+        "icon": "img/icons/skills/ashmist_q.png"
+      },
+      {
+        "slot": "W",
+        "name": {
+          "tr": "Hayalet Kıyamet Kayışı",
+          "en": "Phantom Cataclysm Drift"
+        },
+        "description": {
+          "tr": "İmleç yönüne akıcı bir hayalet kayışı yapar, yolundaki düşmanlara ölçeklenen Büyü Hasarı verir ve Kor kazanır. Arkanda kısa süre sonra kendiliğinden patlayan 3 alev-sis girdabı bırakır.",
+          "en": "Glides smoothly through enemies toward the cursor, dealing scaling Magic Damage and generating Ember. Leaves 3 volatile vortices behind that auto-detonate for additional Magic Damage."
+        },
+        "icon": "img/icons/skills/ashmist_w.png"
+      },
+      {
+        "slot": "E",
+        "name": {
+          "tr": "Devasa Hiçlik Süpürgesi",
+          "en": "Colossal Void Sweeper"
+        },
+        "description": {
+          "tr": "Hedef noktada Hiçlik Tekilliği açarak yakındaki düşmanları merkeze çeker ve hemen ardından geniş bir patlamayla ölçeklenen Büyü Hasarı verir.",
+          "en": "Opens a Void Singularity that pulls nearby enemies to the center, immediately detonating in a wide blast for scaling Magic Damage."
+        },
+        "icon": "img/icons/skills/ashmist_e.png"
+      },
+      {
+        "slot": "R",
+        "name": {
+          "tr": "Mobil Kıyamet Fırtınası",
+          "en": "Mobile Cataclysm Storm"
+        },
+        "description": {
+          "tr": "Seni takip eden 4 kuleli bir Kıyamet Fırtınası açarak ölçeklenen Büyü Hasarı verir. Fırtına boyunca Kor yenilenmesi artar, yakındaki düşmanlara düzenli Hiçlik Şimşeği iner ve süre bitiminde yıkıcı final çöküşü patlar.",
+          "en": "Unleashes a mobile 4-spire Cataclysm Storm that follows you and deals scaling Magic Damage. Surges Ember regeneration, strikes nearby foes with periodic Void Lightning, and ends in a devastating final collapse."
+        },
+        "icon": "img/icons/skills/ashmist_r.png"
+      }
+    ],
+    "passive": {
+      "slot": "P",
+      "name": {
+        "tr": "Ebedi Kor Sisi",
+        "en": "Eternal Cinder Shroud"
+      },
+      "description": {
+        "tr": "Sürekli Kor yeniler (dövüş dışında sönmez) ve kalıcı Hareket Hızı kazandırır. Etrafında dönen Kor-Sis Halesi düzenli olarak yakındaki düşmanlara ölçeklenen Büyü Hasarı verir; ölen her düşman zincirleme bir kor patlaması tetikler.",
+        "en": "Passively regenerates Ember (never decays out of combat) and grants permanent Move Speed. An orbiting Cinder-Mist Halo periodically deals scaling Magic Damage to nearby foes, and every slain enemy triggers a chaining cinder explosion."
+      },
+      "icon": "img/icons/skills/ashmist_p.png"
+    }
+  },
+  {
+    "id": "blade-dancer",
+    "sourceClassId": "class_bladedancer",
+    "role": "assassin",
+    "isAvailableInDemo": false,
+    "name": {
+      "tr": "Blade Dancer",
+      "en": "Blade Dancer"
+    },
+    "description": {
+      "tr": "Çelikle dans eden bir düellocu: kılıçları etrafında döner, uçar, yere saplanır ve çizdiği hatlar boyunca düşmanları keser. Ritmi koruyarak İvme kazanır.",
+      "en": "A duelist who dances with steel: blades orbit, fly, plant into the ground and cut enemies along the lines they draw. Keeping the rhythm builds Momentum."
+    },
+    "icon": "img/icons/classes/blade-dancer.png",
+    "stats": {
+      "health": 0,
+      "mana": 0,
+      "damage": 0,
+      "armor": 0,
+      "magicResist": 0,
+      "abilityPower": 0,
+      "critChance": 0,
+      "cooldownReduction": 0
+    },
+    "skills": [
+      {
+        "slot": "Q",
+        "name": {
+          "tr": "Partner Dikişi",
+          "en": "Partner Stitch"
+        },
+        "description": {
+          "tr": "Halkandan bir kılıcı imleç yönüne fırlatır. İlk isabet ettiği düşmana veya hedef noktaya saplanarak çevresine ölçeklenen Fiziksel Hasar verir ve dönerek düzenli hasar vurmaya devam eder. 2 şarj biriktirir.",
+          "en": "Throws a blade from your halo toward the cursor. It plants into the first enemy hit or the target point, dealing scaling Physical Damage and spinning to strike nearby foes over time. Holds 2 charges."
+        },
+        "icon": "img/icons/skills/blade-dancer_q.png"
+      },
+      {
+        "slot": "W",
+        "name": {
+          "tr": "Halka Kapanışı",
+          "en": "Closing Circle"
+        },
+        "description": {
+          "tr": "Dikili tüm kılıçları kendine çağırır. Her kılıç hattı boyunca düşmanları keserek ölçeklenen Fiziksel Hasar verir; aynı düşmandan geçen ek hatlar hasarı katlar. Kılıçlar dönerken çevrende dönerek alan hasarı vurursun ve Kusursuz Figür ile şarj ile bekleme süresi kazanırsın.",
+          "en": "Recalls all planted blades to you. Each blade slices foes along its line for scaling Physical Damage, with overlapping lines amplifying damage. Returning blades trigger a spinning strike around you, and multi-line hits trigger Perfect Figure for charge and cooldown refunds."
+        },
+        "icon": "img/icons/skills/blade-dancer_w.png"
+      },
+      {
+        "slot": "E",
+        "name": {
+          "tr": "Eş Değiştirme",
+          "en": "Partner Swap"
+        },
+        "description": {
+          "tr": "İmlece en yakın dikili kılıçla yer değiştirir; kılıç eski konumuna saplanır. Dikili kılıç yoksa ileri süzülürsün. Yolundaki düşmanlar ölçeklenen Fiziksel Hasar alır, kısa süreli dokunulmazlık ile İvme kazanır ve çoklu isabette bekleme süresi iadesi alırsın.",
+          "en": "Swaps places with the planted blade nearest the cursor, planting it where you stood, or glides forward if none is planted. Deals scaling Physical Damage along your path, grants brief invulnerability and Momentum, and refunds cooldown on multi-hits."
+        },
+        "icon": "img/icons/skills/blade-dancer_e.png"
+      },
+      {
+        "slot": "R",
+        "name": {
+          "tr": "Son Perde",
+          "en": "Final Curtain"
+        },
+        "description": {
+          "tr": "Süre boyunca kılıç halkan genişler ve güçlenir; kılıç teması daha fazla hasar verir, Partner Dikişi şarj harcamaz ve her Eş Değiştirme bedelsiz bir kılıç diker. Perde inerken tüm kılıçlar önündeki noktada birleşerek yıkıcı Reverans darbesi indirir.",
+          "en": "Expands and empowers your blade halo for the duration: blade hits deal increased damage, Partner Stitch costs no charge, and every Partner Swap plants a free blade. As the curtain falls, all blades converge ahead of you in a devastating Reverence strike."
+        },
+        "icon": "img/icons/skills/blade-dancer_r.png"
+      }
+    ],
+    "passive": {
+      "slot": "P",
+      "name": {
+        "tr": "Kılıç Halkası",
+        "en": "Blade Halo"
+      },
+      "description": {
+        "tr": "Etrafında dönen kılıç halkası değdiği düşmanlara ölçeklenen Fiziksel Hasar verir. Üç Adım'ın son vuruşu ve her yeteneğin ilk isabeti halkaya kılıç ekler; halka dolduğunda Kreşendo aktifleşerek Hareket ve Saldırı Hızı kazandırır. Saldırmak ve hareket etmek İvme biriktirir.",
+        "en": "Orbiting blades deal scaling Physical Damage to enemies they touch. The final strike of Three-Step and the first hit of each skill add a blade; a full halo triggers Crescendo for bonus Movement and Attack Speed. Attacking and moving build Momentum."
+      },
+      "icon": "img/icons/skills/blade-dancer_p.png"
+    }
+  },
+  {
+    "id": "chronomancer",
+    "sourceClassId": "class_chronomancer",
+    "role": "caster",
+    "isAvailableInDemo": true,
+    "name": {
+      "tr": "Chronomancer",
+      "en": "Chronomancer"
+    },
+    "description": {
+      "tr": "Zamanın akışını büken, müttefiklerini hızlandırıp yaraları geri saran ve düşmanlarını zamanda donduran uzay-zaman ustası.",
+      "en": "Master of temporal anomalies, warping time to accelerate allies, rewind wounds, and freeze enemies in stasis."
+    },
+    "icon": "img/icons/classes/chronomancer.png",
+    "stats": {
+      "health": 0,
+      "mana": 0,
+      "damage": 0,
+      "armor": 0,
+      "magicResist": 0,
+      "abilityPower": 0,
+      "critChance": 0,
+      "cooldownReduction": 0
+    },
+    "skills": [
+      {
+        "slot": "Q",
+        "name": {
+          "tr": "Zamansal Yarık",
+          "en": "Temporal Rift"
+        },
+        "description": {
+          "tr": "Koşarken zamanı ileri doğru yararak ölçeklenen Büyü Hasarı verir ve rakipleri yavaşlatır. Kısa süre sonra yarık kapanıp yankılanarak ek Büyü ve Gerçek Hasar vurur.",
+          "en": "Cleaves time forward while moving, dealing scaling Magic Damage and slowing enemies. Moments later, the rift snaps shut to echo bonus Magic and True Damage."
+        },
+        "icon": "img/icons/skills/chronomancer_q.png"
+      },
+      {
+        "slot": "W",
+        "name": {
+          "tr": "Usturlap Girdabı",
+          "en": "Astrolabe Singularity"
+        },
+        "description": {
+          "tr": "Hedef noktada Usturlap Girdabı açarak rakipleri merkeze çeker ve düzenli Büyü ile Gerçek Hasar vurur. Ayrıca bekleyen sönümleme hasarını temizler, son 3 saniyede kaybedilen canın bir kısmını iyileştirir ve Kalkan kazandırır.",
+          "en": "Opens an Astrolabe Singularity that pulls foes inward and deals periodic Magic and True Damage. Clears pending staggered damage, restores part of health lost in the last 3 seconds, and grants a Shield."
+        },
+        "icon": "img/icons/skills/chronomancer_w.png"
+      },
+      {
+        "slot": "E",
+        "name": {
+          "tr": "Zamansal Sıçrama",
+          "en": "Chronoshift"
+        },
+        "description": {
+          "tr": "İmlece doğru dokunulmaz biçimde sıçrar, geride Kristal Zaman İllüzyonu bırakır ve Zamansal Yarık bekleme süresini anında sıfırlar. İllüzyon kısa süre sonra patlayarak Büyü ve Gerçek Hasar verir.",
+          "en": "Phases untargetable toward the cursor, leaving behind a Crystalline Time Illusion and instantly resetting Temporal Rift. The illusion soon detonates for scaling Magic and True Damage."
+        },
+        "icon": "img/icons/skills/chronomancer_e.png"
+      },
+      {
+        "slot": "R",
+        "name": {
+          "tr": "Yıldız Saati Kıyameti",
+          "en": "Celestial Sundial"
+        },
+        "description": {
+          "tr": "Geniş bir alanda Yıldız Saati açar: rakipleri zaman kilidine alır ve yetenek bekleme sürelerini hızlandırır. Dönen kadran ışınları her turda Büyü ve Gerçek Hasar keser; süre sonunda veya tekrar basıldığında kadran çökerek yıkıcı bir patlama yaratır.",
+          "en": "Manifests a wide Celestial Sundial that locks foes in time and accelerates all cooldowns. Sweeping clock hands slice enemies for Magic and True Damage each pulse, collapsing on expiry or recast for a massive detonation."
+        },
+        "icon": "img/icons/skills/chronomancer_r.png"
+      }
+    ],
+    "passive": {
+      "slot": "P",
+      "name": {
+        "tr": "Kırık Zaman Dokusu",
+        "en": "Chronoweave"
+      },
+      "description": {
+        "tr": "Pasif yuvaya tıklayarak 4 Zaman Çağı arasında geçiş yapabilirsin. Yetenek isabetleri Hareket Hızı, Mana yenilenmesi ve bekleme süresi azaltma sağlayan Zaman Nabzı yükleri biriktirir. Zaman İzi dolan rakipte Paradoks Kırılması patlayarak Büyü ve Gerçek Hasar vurup zaman kilidi uygular; alınan hasarın bir kısmı zamana yayılır.",
+        "en": "Click the passive slot to switch between 4 Temporal Ages. Skill hits build Chrono Pulse stacks granting Move Speed, Mana regeneration, and cooldown trimming. Max Time Marks erupt in a Paradox Shatter dealing Magic and True Damage with a time lock, while a portion of incoming damage is staggered over time."
+      },
+      "icon": "img/icons/skills/chronomancer_p.png"
+    }
+  },
+  {
+    "id": "inquisitor",
+    "sourceClassId": "class_inquisitor",
+    "role": "hybrid",
+    "isAvailableInDemo": false,
+    "name": {
+      "tr": "Inquisitor",
+      "en": "Inquisitor"
+    },
+    "description": {
+      "tr": "Üç farklı Engizisyon Yolu arasında geçiş yapabilen yüksek tempolu yargıç: İnfazcı, Prangacı ve Arındırıcı. Pasif yuvasına tıklayarak oynanışını anında değiştir.",
+      "en": "A high-tempo arbiter switching across three Inquisition Decrees: Executioner, Chainbinder, and Purifier. Click the Passive slot out of combat to switch playstyles."
+    },
+    "icon": "img/icons/classes/inquisitor.png",
+    "stats": {
+      "health": 0,
+      "mana": 0,
+      "damage": 0,
+      "armor": 0,
+      "magicResist": 0,
+      "abilityPower": 0,
+      "critChance": 0,
+      "cooldownReduction": 0
+    },
+    "skills": [
+      {
+        "slot": "Q",
+        "name": {
+          "tr": "Yargı Çekici",
+          "en": "Judgment Strike"
+        },
+        "description": {
+          "tr": "Koşarken dev bir yargı çekici indirip ileri şok yarığı yollar, ölçeklenen Fiziksel Hasar vurur ve merkezdeki düşmanları sersemletir.",
+          "en": "Slams a colossal hammer while moving, sending a shockwave fissure that deals scaling Physical Damage and stuns enemies in the core."
+        },
+        "icon": "img/icons/skills/inquisitor_q.png"
+      },
+      {
+        "slot": "W",
+        "name": {
+          "tr": "Demir Yemin",
+          "en": "Iron Verdict"
+        },
+        "description": {
+          "tr": "Anında Kalkan ve Zırh kazanır, ardından etrafa şok patlamasıyla ölçeklenen Fiziksel Hasar vurup düşmanları yavaşlatır ve bir sonraki Yargı Çekici yeteneğini güçlendirir.",
+          "en": "Instantly gains a Shield and Armor, then erupts with a shockwave dealing scaling Physical Damage, slowing foes, and empowering your next Judgment Strike."
+        },
+        "icon": "img/icons/skills/inquisitor_w.png"
+      },
+      {
+        "slot": "E",
+        "name": {
+          "tr": "İman Koşusu",
+          "en": "Zealot's Zeal"
+        },
+        "description": {
+          "tr": "Kısa süreliğine yüksek Hareket Hızı ve Saldırı Hızı kazanır. Etrafındaki kızıl yargı konisi temas eden düşmanlara ölçeklenen Fiziksel Hasar vurur ve İlahi Güç üretir.",
+          "en": "Temporarily boosts Move Speed and Attack Speed while a crimson wrath cone slices enemies on contact for scaling Physical Damage and generates Divine Power."
+        },
+        "icon": "img/icons/skills/inquisitor_e.png"
+      },
+      {
+        "slot": "R",
+        "name": {
+          "tr": "Kızıl Giyotin",
+          "en": "Crimson Guillotine"
+        },
+        "description": {
+          "tr": "Gökten dev bir Kızıl Giyotin çakarak ölçeklenen Fiziksel Hasar vurur; canı %30 altındaki hedeflere ek Gerçek Hasar infazı uygular ve Kızıl Hale kazandırır.",
+          "en": "Drops a colossal Crimson Guillotine dealing scaling Physical Damage, executing enemies below 30% Health with bonus True Damage and granting Crimson Halo."
+        },
+        "icon": "img/icons/skills/inquisitor_r.png"
+      }
+    ],
+    "passive": {
+      "slot": "P",
+      "name": {
+        "tr": "Engizitörün Hükmü",
+        "en": "Inquisitor's Verdict"
+      },
+      "description": {
+        "tr": "Pasif yuvasına tıklayarak İnfazcı, Prangacı ve Arındırıcı yolları arasında geçiş yap. Saldırılar 3 yığında patlayan Hüküm Damgası bırakarak ölçeklenen Gerçek Hasar vurur; canı düşük hedeflere bonus Gerçek Hasar uygulanır ve sersemletme, damga patlatma veya öldürme tüm bekleme sürelerini kısaltır.",
+        "en": "Click the passive slot out of combat to switch between Executioner, Chainbinder, and Purifier. Hits apply Verdict Mark, detonating at 3 stacks for scaling True Damage. Low-health targets suffer bonus True Damage, and stuns, detonations, or kills reduce all cooldowns."
+      },
+      "icon": "img/icons/skills/inquisitor_p.png"
+    }
+  },
+  {
+    "id": "rogue",
+    "sourceClassId": "class_rogue",
+    "role": "assassin",
+    "isAvailableInDemo": false,
+    "name": {
+      "tr": "Rogue",
+      "en": "Rogue"
+    },
+    "description": {
+      "tr": "Göz açıp kapayıncaya kadar gölgelere karışan, zehirli hançerleri ve kritik vuruşlarıyla hedeflerini yok eden sinsi avcı.",
+      "en": "A cunning shadow stalker exploiting critical strikes, toxic venoms, and deceptive vanishes."
+    },
+    "icon": "img/icons/classes/rogue.png",
+    "stats": {
+      "health": 0,
+      "mana": 0,
+      "damage": 0,
+      "armor": 0,
+      "magicResist": 0,
+      "abilityPower": 0,
+      "critChance": 0,
+      "cooldownReduction": 0
+    },
+    "skills": [
+      {
+        "slot": "Q",
+        "name": {
+          "tr": "Bıçak Dansı",
+          "en": "Blade Dance"
+        },
+        "description": {
+          "tr": "İleri atılarak yolundaki düşmanlara ölçeklenen Fiziksel Hasar verir. Bir düşmanı öldürürse bekleme süresi anında sıfırlanır.",
+          "en": "Dashes forward, dealing scaling Physical Damage. Killing an enemy immediately resets the cooldown."
+        },
+        "icon": "img/icons/skills/rogue_q.png"
+      },
+      {
+        "slot": "W",
+        "name": {
+          "tr": "Dikenli Geri Çekilme",
+          "en": "Caltrop Vault"
+        },
+        "description": {
+          "tr": "Geriye doğru çevik bir takla atar ve çıktığı noktaya düşmanları yavaşlatan dikenler bırakır.",
+          "en": "Vaults backwards and scatters caltrops that slow pursuing enemies."
+        },
+        "icon": "img/icons/skills/rogue_w.png"
+      },
+      {
+        "slot": "E",
+        "name": {
+          "tr": "Gölge Pelerini",
+          "en": "Cloak of Shadows"
+        },
+        "description": {
+          "tr": "Üzerindeki olumsuz etkileri temizler, Hareket Hızı kazanır ve kısa süreliğine görünmez olur.",
+          "en": "Cleanses negative effects, boosts Movement Speed, and turns invisible for a short duration."
+        },
+        "icon": "img/icons/skills/rogue_e.png"
+      },
+      {
+        "slot": "R",
+        "name": {
+          "tr": "Ölüm Çarkı",
+          "en": "Death Blossom"
+        },
+        "description": {
+          "tr": "Etrafına ölümcül bıçaklar saçarak yakındaki tüm düşmanlara saniye başına yüksek ölçeklenen Fiziksel Hasar verir.",
+          "en": "Whirls deadly daggers around you, dealing rapid scaling Physical Damage per second to all nearby enemies."
+        },
+        "icon": "img/icons/skills/rogue_r.png"
+      }
+    ],
+    "passive": {
+      "slot": "P",
+      "name": {
+        "tr": "Adrenalin Patlaması",
+        "en": "Adrenaline Rush"
+      },
+      "description": {
+        "tr": "Hareket ettikçe Adrenalin biriktirir. Maksimum yükte bir sonraki saldırın yüksek Kritik Vuruş şansı kazanır ve kısa süreliğine Hareket Hızı artışı elde edersin.",
+        "en": "Moving builds Adrenaline. At max stacks, your next attack gains high Critical Strike Chance and grants a burst of Movement Speed."
+      },
+      "icon": "img/icons/skills/rogue_p.png"
+    }
+  },
+  {
+    "id": "shadow-hunter",
+    "sourceClassId": "class_shadowhunter",
+    "role": "ranged",
+    "isAvailableInDemo": true,
+    "name": {
+      "tr": "Gölge Avcısı",
+      "en": "Shadow Hunter"
+    },
+    "description": {
+      "tr": "İkiz gölge arbaletleriyle koşarken hiç durmadan ok yağdıran, avlarını işaretleyip zincirleme patlatan ve hayalet yankılarıyla savaş alanını yöneten çevik tutulma avcısı.",
+      "en": "An agile eclipse marksman wielding twin shadow crossbows, firing relentlessly on the move, chaining Prey Mark detonations across packs, and commanding spectral decoys in battle."
+    },
+    "icon": "img/icons/classes/shadow-hunter.png",
+    "stats": {
+      "health": 0,
+      "mana": 0,
+      "damage": 0,
+      "armor": 0,
+      "magicResist": 0,
+      "abilityPower": 0,
+      "critChance": 0,
+      "cooldownReduction": 0
+    },
+    "skills": [
+      {
+        "slot": "Q",
+        "name": {
+          "tr": "Gölge Yaylımı",
+          "en": "Eclipse Barrage"
+        },
+        "description": {
+          "tr": "Koşarken imleç yönüne yelpaze şeklinde delici gölge okları fırlatır; her ok ölçeklenen Fiziksel Hasar verir ve hedefleri yavaşlatır. Av İşaretli bir hedefi deldiğinde yakındaki düşmanlara güdümlü gölge kıymıkları sıçratır.",
+          "en": "Unleashes a fan of piercing shadow bolts while moving, dealing scaling Physical Damage and slowing foes. Piercing a Prey Marked target launches homing shadow shards at nearby enemies."
+        },
+        "icon": "img/icons/skills/shadow-hunter_q.png"
+      },
+      {
+        "slot": "W",
+        "name": {
+          "tr": "Karanlık Kapan",
+          "en": "Umbral Snare"
+        },
+        "description": {
+          "tr": "Hedef noktada bir gölge kapanı kurar. İlk darbede ölçeklenen Fiziksel Hasar verir, hedefleri gölge zincirleriyle bağlayıp Av İşareti ve yavaşlatma uygular; alandaki düşmanlara yerden mızraklar fışkırır ve aldıkları hasar artar.",
+          "en": "Deploys a shadow trap that deals scaling Physical Damage on impact, tethers foes with shadow chains, and applies Prey Mark and a slow. Shadow spikes erupt repeatedly inside the zone, amplifying damage taken."
+        },
+        "icon": "img/icons/skills/shadow-hunter_w.png"
+      },
+      {
+        "slot": "E",
+        "name": {
+          "tr": "Hayalet Sıçrayışı",
+          "en": "Phantom Vault"
+        },
+        "description": {
+          "tr": "İmleç yönüne kısa dokunulmazlıkla hızla sıçrar ve Odak kazanır. Çıkış noktasında etrafa 3 ok sıkan ve patlayarak yavaşlatan bir Gölge Yankısı bırakır; atılım sonunda Saldırı Hızı kazanır ve sıradaki Gölge Yaylımı bedelsiz olur.",
+          "en": "Vaults toward the cursor with brief invulnerability, gaining Focus. Leaves behind a spectral Shadow Echo that fires 3 bolts before detonating to slow foes, while granting Attack Speed and making your next Eclipse Barrage free."
+        },
+        "icon": "img/icons/skills/shadow-hunter_e.png"
+      },
+      {
+        "slot": "R",
+        "name": {
+          "tr": "Gecenin İnfazı",
+          "en": "Nightfall Sovereign"
+        },
+        "description": {
+          "tr": "Tutulma gücüne bürünerek açılışta çevredeki geniş alana ok yağdırır, Av İşareti ve yavaşlatma uygular. Süre boyunca Hareket Hızı, ek Kritik Hasar, yarı Odak bedeli ve koşarken otomatik ateş eden iki omuz arbaleti kazanır; bitişte veya tekrar basıldığında gökten dev tutulma mızrağı indirir.",
+          "en": "Embraces the eclipse, raining shadow arrows on cast to deal Physical Damage, apply Prey Mark, and slow foes. Grants Move Speed, bonus Critical Damage, halved Focus costs, and twin floating crossbows that fire on the move. Recast or let expire to drop a colossal eclipse spear."
+        },
+        "icon": "img/icons/skills/shadow-hunter_r.png"
+      }
+    ],
+    "passive": {
+      "slot": "P",
+      "name": {
+        "tr": "Gölge Avı",
+        "en": "Shadow Prowl"
+      },
+      "description": {
+        "tr": "Sürekli Odak yeniler ve kalıcı Hareket Hızı kazanır. Saldırılar hedeflere Av İşareti bırakarak aldıkları Kritik Hasarı artırır; işaretli hedef öldüğünde veya yükleri dolduğunda patlayarak Fiziksel Hasar vurur, işareti çevreye yayar, Odak ile Av İvmesi kazandırır ve Hayalet Sıçrayışı bekleme süresini kısaltır.",
+        "en": "Passively regenerates Focus and grants permanent Move Speed. Attacks apply Prey Mark, amplifying Critical Damage taken. When a marked foe dies or reaches max stacks, it erupts for Physical Damage, spreading Prey Mark, restoring Focus, granting Hunt Haste, and trimming Phantom Vault's cooldown."
+      },
+      "icon": "img/icons/skills/shadow-hunter_p.png"
+    }
+  },
+  {
+    "id": "shaman",
+    "sourceClassId": "class_shaman",
+    "role": "caster",
+    "isAvailableInDemo": false,
+    "name": {
+      "tr": "Şaman",
+      "en": "Shaman"
+    },
+    "description": {
+      "tr": "Yerden fışkıran dikenli sarmaşıklar ile gökten inen muson çağlayanlarını birleştirerek geniş alanları zincirleme Filiz Patlamalarıyla temizleyen doğa büyücüsü.",
+      "en": "A primal nature caster who weaves erupting thorny vines with skyfall monsoon deluges to clear vast packs in chaining Verdant Blooms."
+    },
+    "icon": "img/icons/classes/shaman.png",
+    "stats": {
+      "health": 0,
+      "mana": 0,
+      "damage": 0,
+      "armor": 0,
+      "magicResist": 0,
+      "abilityPower": 0,
+      "critChance": 0,
+      "cooldownReduction": 0
+    },
+    "skills": [
+      {
+        "slot": "Q",
+        "name": {
+          "tr": "Dikenli Kök Fışkırması",
+          "en": "Erupting Bramble Vines"
+        },
+        "description": {
+          "tr": "Hedef noktada dikenli sarmaşıklar fışkırtarak ölçeklenen Büyü Hasarı verir ve düşmanları yavaşlatır. Sırılsıklam hedefleri kökleyip Filiz Patlaması tetikler; çağlayan altında hasarı artar ve yerde kalan diken halısı zamanla hasar vurmaya devam eder.",
+          "en": "Erupts thorny vines at the target point, dealing scaling Magic Damage and slowing foes. Roots Soaked targets and triggers Verdant Bloom, gains bonus damage under a Deluge, and leaves a damaging bramble carpet behind."
+        },
+        "icon": "img/icons/skills/shaman_q.png"
+      },
+      {
+        "slot": "W",
+        "name": {
+          "tr": "Gökten Çağlayan",
+          "en": "Skyfall Deluge"
+        },
+        "description": {
+          "tr": "Hedefin üstünde fırtına bulutu açarak gökten çağlayan akıtır; açılışta ve düzenli aralıklarla ölçeklenen Büyü Hasarı vurur. Alandaki herkesi sürekli Sırılsıklam edip yavaşlatır; yağmur içindeyken Hareket Hızı, Mana ve Can yenilenmesi kazanırsın.",
+          "en": "Summons a storm canopy that pours a deluge over the area, dealing impact and periodic scaling Magic Damage while keeping foes Soaked and slowed. Standing inside grants Move Speed, Mana, and Health regeneration."
+        },
+        "icon": "img/icons/skills/shaman_w.png"
+      },
+      {
+        "slot": "E",
+        "name": {
+          "tr": "Akıntı Sürgünü",
+          "en": "Tidal Root Surge"
+        },
+        "description": {
+          "tr": "Su dalgası ve sarmaşık izi üzerinde ileri sörf yaparak yol üzerindeki düşmanlara ölçeklenen Büyü Hasarı verir, onları Sırılsıklam eder ve izine toplar. Varışta Su-Kök Kalkanı ile Hareket Hızı kazanır; en fazla 2 yük biriktirir.",
+          "en": "Surfs forward on a tidal wave and vine wake, dealing scaling Magic Damage, applying Soaked, and gathering foes inward. Grants a Hydro-Vine Shield and Move Speed on arrival. Holds up to 2 charges."
+        },
+        "icon": "img/icons/skills/shaman_e.png"
+      },
+      {
+        "slot": "R",
+        "name": {
+          "tr": "Kadim Muson Totemi",
+          "en": "Primal Monsoon Totem"
+        },
+        "description": {
+          "tr": "Yerden dev bir sarmaşıklı Şaman Totemi yükselterek geniş alana tufan indirir; her dalga hasar, Sırılsıklam ve yavaşlatma uygular. Totem düzenli olarak 4 hedefe kök mızrağı saplayıp Filiz Patlaması patlatır, Q ve W bekleme sürelerini hızlandırır ve bitişte ya da tekrar basıldığında Tufan Patlaması tetikler.",
+          "en": "Raises a colossal vine-wrapped Shaman Totem unleashing a wide deluge that damages, Soaks, and slows enemies. Periodically impales up to 4 targets with root spears that trigger Verdant Bloom, accelerates Q and W cooldowns, and ends in a Deluge Burst on expiry or recast."
+        },
+        "icon": "img/icons/skills/shaman_r.png"
+      }
+    ],
+    "passive": {
+      "slot": "P",
+      "name": {
+        "tr": "Can Suyu ve Filizlenme",
+        "en": "Living Monsoon"
+      },
+      "description": {
+        "tr": "Sürekli Mana yeniler ve Yetenek Gücüne bağlı olarak yetenek alan yarıçapını genişletir. Su etkileri hedefleri Sırılsıklam ederek aldıkları büyü hasarını artırır; sarmaşıklar Sırılsıklam hedeflere vurduğunda veya ıslak düşmanlar öldüğünde zincirleme Filiz Patlaması tetiklenerek Hareket Hızı, Mana ve Can kazandırır.",
+        "en": "Passively restores Mana and expands skill area with Ability Power. Water effects leave foes Soaked, increasing Magic Damage taken. Vines hitting Soaked targets or Soaked deaths trigger a chaining Verdant Bloom that grants stacking Move Speed, Mana, and Health."
+      },
+      "icon": "img/icons/skills/shaman_p.png"
+    }
+  },
+  {
+    "id": "shardbinder",
+    "sourceClassId": "class_shardbinder",
+    "role": "caster",
+    "isAvailableInDemo": false,
+    "name": {
+      "tr": "Shardbinder",
+      "en": "Shardbinder"
+    },
+    "description": {
+      "tr": "Astral kristal rezonansını bükerek ölümcül kristal parçacıkları fırlatan ve kristal kırılmaları yaratan gizemli büyücü.",
+      "en": "Manipulator of crystalline resonance, hurling astral shards and creating devastating crystal fractures."
+    },
+    "icon": "img/icons/classes/shardbinder.png",
+    "stats": {
+      "health": 0,
+      "mana": 0,
+      "damage": 0,
+      "armor": 0,
+      "magicResist": 0,
+      "abilityPower": 0,
+      "critChance": 0,
+      "cooldownReduction": 0
+    },
+    "skills": [
+      {
+        "slot": "Q",
+        "name": {
+          "tr": "Cam Şuriken",
+          "en": "Glass Shuriken"
+        },
+        "description": {
+          "tr": "Hızla 3 cam parçası fırlatarak ölçeklenen Büyü Hasarı verir. İsabetler hedefte Kırık işareti bırakır.",
+          "en": "Rapidly throws 3 glass shards dealing scaling Magic Damage and applying a Fracture mark."
+        },
+        "icon": "img/icons/skills/shardbinder_q.png"
+      },
+      {
+        "slot": "W",
+        "name": {
+          "tr": "Ayna Görüntüsü",
+          "en": "Mirror Image"
+        },
+        "description": {
+          "tr": "Geriye doğru atılıp camdan bir kopya bırakır. Kopya düşmanları kışkırtır ve 3 saniye sonra patlayarak ölçeklenen Büyü Hasarı verir ve yakındakileri sersemletir.",
+          "en": "Dashes backwards while leaving a glass decoy behind. The decoy taunts enemies and explodes after 3 seconds for scaling Magic Damage and a stun."
+        },
+        "icon": "img/icons/skills/shardbinder_w.png"
+      },
+      {
+        "slot": "E",
+        "name": {
+          "tr": "Kırılma Vuruşu",
+          "en": "Shatter Strike"
+        },
+        "description": {
+          "tr": "Yere vurarak önündeki konik alanda ölçeklenen Büyü Hasarı verir. Kırık işareti taşıyan düşmanlar artırılmış hasar alır ve işaret patlar.",
+          "en": "Slams the ground to deal scaling Magic Damage in a cone. Enemies marked with Fracture take amplified damage as the mark detonates."
+        },
+        "icon": "img/icons/skills/shardbinder_e.png"
+      },
+      {
+        "slot": "R",
+        "name": {
+          "tr": "Kaleydoskop",
+          "en": "The Kaleidoscope"
+        },
+        "description": {
+          "tr": "5 dev ayna çağırır ve bir lazer ışını ateşler. Işın aynalardan sekerek bir ışık ağı oluşturur ve içerideki tüm düşmanlara saniye başına ölçeklenen Büyü Hasarı verir.",
+          "en": "Summons 5 giant mirrors and fires a laser beam that ricochets into a web of light, dealing scaling Magic Damage per second to all enemies caught inside."
+        },
+        "icon": "img/icons/skills/shardbinder_r.png"
+      }
+    ],
+    "passive": {
+      "slot": "P",
+      "name": {
+        "tr": "Prizma Deri",
+        "en": "Prism Skin"
+      },
+      "description": {
+        "tr": "Belirli aralıklarla Prizma Yükü biriktirir. Hasar aldığında bir yük kırılarak saldırgana Yetenek Gücüyle ölçeklenen Gerçek Hasar yansıtır.",
+        "en": "Periodically builds Prism Stacks. When you take damage, a stack shatters to reflect True Damage scaling with Ability Power back to the attacker."
+      },
+      "icon": "img/icons/skills/shardbinder_p.png"
+    }
+  },
+  {
+    "id": "sorcerer",
+    "sourceClassId": "class_sorcerer",
+    "role": "caster",
+    "isAvailableInDemo": true,
+    "name": {
+      "tr": "Sorcerer",
+      "en": "Sorcerer"
+    },
+    "description": {
+      "tr": "Saf büyü enerjisini kontrol eden; gökten alevli meteorlar ve şimşek fırtınaları yağdıran arkan büyü ustası.",
+      "en": "Wielder of raw arcane chaos, raining elemental meteors and lightning cascades upon all opposition."
+    },
+    "icon": "img/icons/classes/sorcerer.png",
+    "stats": {
+      "health": 0,
+      "mana": 0,
+      "damage": 0,
+      "armor": 0,
+      "magicResist": 0,
+      "abilityPower": 0,
+      "critChance": 0,
+      "cooldownReduction": 0
+    },
+    "skills": [
+      {
+        "slot": "Q",
+        "name": {
+          "tr": "Saf Mana Mızrağı",
+          "en": "Pure Mana Lance"
+        },
+        "description": {
+          "tr": "Yürürken de atılabilen parlak bir Mana Mızrağı fırlatarak yolundaki tüm rakipleri deler geçer ve ölçeklenen Büyü Hasarı verir. Seçili elemente göre Ateş, Buz veya Yıldırım biçimine dönüşür.",
+          "en": "Hurls a piercing Mana Lance castable while moving, dealing scaling Magic Damage to all foes in its path. Transforms according to your attuned element."
+        },
+        "icon": "img/icons/skills/sorcerer_q.png"
+      },
+      {
+        "slot": "W",
+        "name": {
+          "tr": "Mana Kalkanı",
+          "en": "Mana Aegis"
+        },
+        "description": {
+          "tr": "Kendini maksimum canına göre ölçeklenen bir Mana Kalkanıyla sarar. Sana vuran saldırganlara ölçeklenen Büyü Hasarı veren güdümlü Mana Parçaları fırlatır.",
+          "en": "Wraps yourself in a Mana Shield scaling with Max Health. Attackers who strike you are pelted by homing Mana Shards dealing scaling Magic Damage."
+        },
+        "icon": "img/icons/skills/sorcerer_w.png"
+      },
+      {
+        "slot": "E",
+        "name": {
+          "tr": "Astral Işınlanma",
+          "en": "Astral Teleport"
+        },
+        "description": {
+          "tr": "Parlak bir enerji küresine dönüşerek imlecinin olduğu yere ışınlanır, seyahat sırasında dokunulmaz olur ve varışta ölçeklenen Büyü Hasarı veren bir Şok Dalgası patlatır.",
+          "en": "Transforms into a blazing energy orb to teleport toward the cursor, becoming briefly invulnerable and unleashing a Shockwave for scaling Magic Damage on arrival."
+        },
+        "icon": "img/icons/skills/sorcerer_e.png"
+      },
+      {
+        "slot": "R",
+        "name": {
+          "tr": "Mana Bulutu",
+          "en": "Mana Cloud"
+        },
+        "description": {
+          "tr": "Etrafında enerji yüklü bir Mana Bulutu oluşturur. Süre boyunca her saniye yakındaki düşmanlara ölçeklenen Büyü Hasarı veren güdümlü Mana Mermileri yağdırır.",
+          "en": "Summons a charged Mana Cloud around you that rains homing Mana Bolts onto nearby enemies every second for scaling Magic Damage."
+        },
+        "icon": "img/icons/skills/sorcerer_r.png"
+      }
+    ],
+    "passive": {
+      "slot": "P",
+      "name": {
+        "tr": "Element Uyumu",
+        "en": "Elemental Attunement"
+      },
+      "description": {
+        "tr": "4 Element Teması (Saf Mana, Ateş, Buz, Elektrik) arasında geçiş yaparak tüm aktif yeteneklerini dönüştürür. Yetenek isabetleri eksik Mananı yeniler ve pasif olarak sürekli Mana kazanırsın; savaş dışındayken Pasif Simgesine tıklayarak elementini değiştirebilirsin.",
+        "en": "Attunes between 4 Elemental Themes (Pure Mana, Fire, Frost, Lightning) to transform every active skill. Skill hits restore missing Mana alongside steady passive Mana regeneration; click the passive icon out of combat to switch elements."
+      },
+      "icon": "img/icons/skills/sorcerer_p.png"
+    }
+  },
+  {
+    "id": "venomancer",
+    "sourceClassId": "class_venomancer",
+    "role": "caster",
+    "isAvailableInDemo": false,
+    "name": {
+      "tr": "Venomancer",
+      "en": "Venomancer"
+    },
+    "description": {
+      "tr": "Çürütücü vebaya ve zehirli sporlara hükmeden, eti ve metali eriten asidik salgılar yayan veba ustası.",
+      "en": "Master of corrosive blight, spreading virulent plagues and toxic spores that melt flesh and steel."
+    },
+    "icon": "img/icons/classes/venomancer.png",
+    "stats": {
+      "health": 0,
+      "mana": 0,
+      "damage": 0,
+      "armor": 0,
+      "magicResist": 0,
+      "abilityPower": 0,
+      "critChance": 0,
+      "cooldownReduction": 0
+    },
+    "skills": [
+      {
+        "slot": "Q",
+        "name": {
+          "tr": "Engerek Dişleri",
+          "en": "Viper Fangs"
+        },
+        "description": {
+          "tr": "İmleç doğrultusuna delen 3 adet zehirli engerek iğnesi fırlatarak ölçeklenen Büyü Hasarı verir ve Zehir Yükü uygular (en fazla 5 yük).",
+          "en": "Fires 3 piercing venomous fangs toward the cursor, dealing scaling Magic Damage and applying stacking Poison (up to 5 stacks)."
+        },
+        "icon": "img/icons/skills/venomancer_q.png"
+      },
+      {
+        "slot": "W",
+        "name": {
+          "tr": "Engerek Kozası",
+          "en": "Viper's Shroud"
+        },
+        "description": {
+          "tr": "5sn boyunca koruyucu toksik koza oluşturur, alınan hasarın %35'ini emer ve yakındaki düşmanlara Zehir uygular.\nTekrar Basış: Kozayı patlatıp rakipleri 1.2sn sersemletir ve Zehir Hasarını tetikler.",
+          "en": "Creates a protective toxic shroud for 5s, absorbing 35% of incoming damage and applying Poison to nearby enemies. Recast: Detonates the shroud, stunning for 1.2s and triggering Poison Damage."
+        },
+        "icon": "img/icons/skills/venomancer_w.png"
+      },
+      {
+        "slot": "E",
+        "name": {
+          "tr": "Gölge Yılanı",
+          "en": "Shadow Serpent"
+        },
+        "description": {
+          "tr": "1. Aşama: Gölgelere eriyip ileri süzülür. Zehirli hedeflerden geçmek bekleme süresinin %50'sini iade eder.\n2. Aşama (3.5sn içinde): Geriye sıçrayıp önüne 3 adet zehirli yılan başı fırlatır.",
+          "en": "Phase 1: Melt into shadows and glide forward. Passing through poisoned targets refunds 50% cooldown. Phase 2 (within 3.5s): Leap backward and launch 3 venomous serpent heads forward."
+        },
+        "icon": "img/icons/skills/venomancer_e.png"
+      },
+      {
+        "slot": "R",
+        "name": {
+          "tr": "Katalitik Bağ",
+          "en": "Catalytic Tether"
+        },
+        "description": {
+          "tr": "Alandaki tüm düşmanlara ölçeklenen Büyü Hasarı verir, 2 Zehir Yükü uygular ve onları asit bağlarıyla kenetler. Bağlanan hedeflerden herhangi birinin aldığı zehir hasarı ağdaki tüm düşmanlara yayılır.",
+          "en": "Deals scaling Magic Damage across an area, applies 2 Poison stacks, and tethers enemies with acid chains so poison damage suffered by any linked foe echoes across the entire network."
+        },
+        "icon": "img/icons/skills/venomancer_r.png"
+      }
+    ],
+    "passive": {
+      "slot": "P",
+      "name": {
+        "tr": "Amansız Toksin",
+        "en": "Incurable Toxin"
+      },
+      "description": {
+        "tr": "Amansız Toksin: Kritik vuramazsın. Sahip olduğun her %1 Kritik Şansı Zehir Hasarını +%1, her %1 Kritik Hasarı Zehir Hasarını +%0.5 ve zehir vuruş hızını artırır.\nToksik Sifon: Verdiğin Zehir Hasarının %8'i seni iyileştirir.\nBulaşma: Zehirli hedefler öldüğünde 4m alandaki rakiplere yüklerini yayar.",
+        "en": "Incurable Toxin: You cannot critically strike. Each 1% Crit Chance increases Poison Damage by +1%, and each 1% Crit Damage increases Poison Damage by +0.5% and tick speed. Toxic Siphon: 8% of your Poison Damage heals you. Contagion: Slain poisoned foes spread their stacks within 4m."
+      },
+      "icon": "img/icons/skills/venomancer_p.png"
+    }
+  },
+  {
+    "id": "warlock",
+    "sourceClassId": "class_warlock",
+    "role": "caster",
+    "isAvailableInDemo": false,
+    "name": {
+      "tr": "Warlock",
+      "en": "Warlock"
+    },
+    "description": {
+      "tr": "Yasak Lanetli Grimoire ve Ruh Zincirleri ustası. Bulaşıcı lanetlerle sürüleri zincirleme eritir; ancak kırılgan yapısı ve boss savaşlarında Kan Antlaşması riski keskin konumlanma ister.",
+      "en": "Master of the forbidden Cursed Grimoire and Soul Chains. Melts packs with contagious chain explosions, balanced by low armor and high-risk Blood Pact management in boss fights."
+    },
+    "icon": "img/icons/classes/warlock.png",
+    "stats": {
+      "health": 0,
+      "mana": 95,
+      "damage": 0,
+      "armor": 0,
+      "magicResist": 8,
+      "abilityPower": 30,
+      "critChance": 0,
+      "cooldownReduction": 0
+    },
+    "skills": [
+      {
+        "slot": "Q",
+        "name": {
+          "tr": "Karanlık Mahzen",
+          "en": "Blighted Vault"
+        },
+        "description": {
+          "tr": "Hedef bölgede Karanlık Mahzen açarak düşmanları merkeze çeker, Lanet ve yavaşlatma uygular, her nabızda ölçeklenen Büyü Hasarı verir ve hedefleri Ruh Zincirleriyle bağlayarak hasarı aralarında yankılar.",
+          "en": "Opens a Dark Vault that pulls enemies inward, applies Agony and a slow, deals scaling Magic Damage per pulse, and links foes with Soul Chains that echo damage between them."
+        },
+        "icon": "img/icons/skills/warlock_q.png"
+      },
+      {
+        "slot": "W",
+        "name": {
+          "tr": "Ruh Hasadı & Kan Antlaşması",
+          "en": "Soul Harvest & Blood Pact"
+        },
+        "description": {
+          "tr": "Önünde dev bir Hayalet Tırpan savurarak ölçeklenen Büyü Hasarı verir; tüm Ruh Parçalarını tüketerek hasarı artırır, Lanetlerin kalan hasarını anında patlatır ve can emer. Kan Antlaşması ile parçan veya Manan yetersizken can feda ederek Ruh Parçası, Mana ve itici şok kazanabilirsin.",
+          "en": "Sweeps a massive Phantom Scythe dealing scaling Magic Damage, consuming all Soul Shards for bonus damage, detonating remaining Agony damage, and siphoning health. Blood Pact lets you sacrifice current health at low Shards or Mana to generate Shards, Mana, and a knockback shock."
+        },
+        "icon": "img/icons/skills/warlock_w.png"
+      },
+      {
+        "slot": "E",
+        "name": {
+          "tr": "Hiçlik Kayması & Rün Kalkanı",
+          "en": "Void Slip & Rune Ward"
+        },
+        "description": {
+          "tr": "İmleç yönüne gölge-zümrüt kayış yapar. Çıkış noktasında etrafa Lanet yayan bir Ruh Yankısı bırakır ve kısa süreliğine Hasar Azaltma ile Hareket Hızı kazanır.",
+          "en": "Slips toward the cursor through fel mist, leaving behind a Soul Echo that spreads Curse while granting temporary Damage Reduction and Move Speed."
+        },
+        "icon": "img/icons/skills/warlock_e.png"
+      },
+      {
+        "slot": "R",
+        "name": {
+          "tr": "Yarık Çağrısı",
+          "en": "Cataclysm of the Grimoire"
+        },
+        "description": {
+          "tr": "Büyü kitabını tam açarak dev bir Ruh Yarığı çağırır; düşmanları çekip zincirler ve her nabızda ölçeklenen Büyü Hasarı verir. Yarık yakınında yetenekler 0 Mana harcar, düzenli Ruh Parçası dolar ve W bekleme süresi kısalır; kapanışta yıkıcı bir Süpernova patlar.",
+          "en": "Opens the Grimoire to summon a colossal Soul Rift that pulls, chains, and pulses scaling Magic Damage. Near the rift, skills cost 0 Mana, Soul Shards regenerate steadily, and Soul Harvest's cooldown is reduced; on collapse, a massive Supernova detonates."
+        },
+        "icon": "img/icons/skills/warlock_r.png"
+      }
+    ],
+    "passive": {
+      "slot": "P",
+      "name": {
+        "tr": "Ruh Antlaşması & Bulaşıcı Lanet",
+        "en": "Soul Pact & Contagion"
+      },
+      "description": {
+        "tr": "Büyü kitabının çevresinde Ruh Parçaları biriktirir. Lanetli düşmanlar zamanla ölçeklenen Büyü Hasarı alır ve aldıkları toplam hasar artar; lanetli bir düşman öldüğünde patlayarak Laneti çevreye sıçratır, +1 Ruh Parçası ve Mana kazandırır.",
+        "en": "Stores Soul Shards around the Grimoire. Cursed enemies take scaling Magic Damage over time and suffer increased damage from all sources; when a Cursed foe dies, it erupts to spread the Curse, granting +1 Soul Shard and restoring Mana."
+      },
+      "icon": "img/icons/skills/warlock_p.png"
     }
   }
 ]

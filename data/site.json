@@ -57,27 +57,75 @@
     "defaultLanguage": "tr",
     "visiblePatchesDefault": 2,
     "effects": {
-      "particleCount": 48,
+      "particleCount": 42,
       "particleMinSize": 2,
-      "particleMaxSize": 7,
-      "particleMinDuration": 8,
-      "particleMaxDuration": 20,
-      "particleMaxDrift": 110,
-      "revealThreshold": 0.12,
-      "revealStaggerMs": 120,
+      "particleMaxSize": 6,
+      "particleMinDuration": 9,
+      "particleMaxDuration": 22,
+      "particleMaxDrift": 95,
+      "revealThreshold": 0.1,
+      "revealStaggerMs": 100,
       "revealStaggerMax": 6,
       "headerScrolledOffset": 40,
       "backToTopOffset": 420,
-      "tiltMaxDeg": 8,
-      "heroParallaxFactor": 0.4,
+      "tiltMaxDeg": 6,
+      "heroParallaxFactor": 0.32,
       "classHueStart": 352,
       "classHueStep": 24,
       "cursorTrailLength": 22,
       "cursorSparkPool": 28,
-      "statFillDurationMs": 950,
-      "statStaggerMs": 70
+      "statFillDurationMs": 900,
+      "statStaggerMs": 65
     }
   },
+  "heroHighlights": [
+    {
+      "value": "43",
+      "labelKey": "highlight_classes"
+    },
+    {
+      "valueKey": "highlight_coop_val",
+      "labelKey": "highlight_coop"
+    },
+    {
+      "value": "20",
+      "labelKey": "highlight_languages"
+    }
+  ],
+  "classFilters": [
+    {
+      "id": "all",
+      "labelKey": "filter_all"
+    },
+    {
+      "id": "demo",
+      "labelKey": "filter_demo"
+    },
+    {
+      "id": "melee",
+      "labelKey": "filter_melee"
+    },
+    {
+      "id": "ranged",
+      "labelKey": "filter_ranged"
+    },
+    {
+      "id": "caster",
+      "labelKey": "filter_caster"
+    },
+    {
+      "id": "bruiser",
+      "labelKey": "filter_bruiser"
+    },
+    {
+      "id": "assassin",
+      "labelKey": "filter_assassin"
+    },
+    {
+      "id": "hybrid",
+      "labelKey": "filter_hybrid"
+    }
+  ],
   "socialLinks": [
     {
       "name": "Steam",
@@ -89,10 +137,10 @@
     },
     {
       "name": "YouTube",
-      "url": "https://youtube.com"
+      "url": "https://www.youtube.com/@fallofthevoidgame"
     },
     {
-      "name": "X (Twitter)",
+      "name": "X",
       "url": "https://x.com/FallofTheVoid"
     }
   ],
@@ -106,153 +154,114 @@
     "demo": "https://store.steampowered.com/app/5397890/Fall_of_the_Void_Demo/"
   },
   "media": {
-    "heroImage": "img/gameplay/hero.webp",
-    "poster": "img/gameplay/poster.webp",
-    "video": "img/gameplay/montage.mp4",
-    "duration": "01:11",
+    "heroImage": "img/gameplay/hero-2026.webp",
+    "heroLogo": "img/gameplay/logo-title-2026.webp",
+    "poster": "img/gameplay/trailer-poster-2026.webp",
+    "video": "img/gameplay/trailer-2026.mp4",
+    "duration": "00:21",
+    "loreBackground": "img/gameplay/bg-cemetery-2026.webp",
+    "ctaBackground": "img/gameplay/bg-portal-2026.webp",
+    "atmosphericBackgrounds": [
+      "img/gameplay/hero-2026.webp",
+      "img/gameplay/bg-portal-2026.webp",
+      "img/gameplay/bg-cemetery-2026.webp",
+      "img/gameplay/bg-cathedral-2026.webp"
+    ],
     "gallery": [
       {
-        "full": "img/gameplay/gallery-1.webp",
-        "thumbnail": "img/gameplay/gallery-1-thumb.webp",
+        "full": "img/gameplay/gallery-2026-1.webp",
+        "thumbnail": "img/gameplay/gallery-2026-1-thumb.webp",
         "caption": {
-          "tr": "Tutulma Güneşi ve Hiçlik Patlaması",
-          "en": "Eclipse Sun & Void Detonation"
+          "tr": "Soulwarden — Ruh Girdabı ve Ay Baladı",
+          "en": "Soulwarden — Soul Vortex & Moonlit Ballad"
         },
         "alt": {
-          "tr": "Gökyüzünde açılan tutulma güneşi ve mor-altın alan patlaması.",
-          "en": "Eclipse sun and purple-gold area detonation in combat."
+          "tr": "Gece taş avlusunda açılan altın-turkuaz rün çemberi ve ruh girdabı patlaması.",
+          "en": "Golden-turquoise rune circle and soul vortex erupting in a nocturnal stone courtyard."
         }
       },
       {
-        "full": "img/gameplay/gallery-2.webp",
-        "thumbnail": "img/gameplay/gallery-2-thumb.webp",
+        "full": "img/gameplay/gallery-2026-2.webp",
+        "thumbnail": "img/gameplay/gallery-2026-2-thumb.webp",
         "caption": {
-          "tr": "Mühürlü Rün Arenası",
-          "en": "Sealed Rune Arena"
+          "tr": "Dragonlord — Ejderha Formu ve Lav Çemberi",
+          "en": "Dragonlord — Dragon Form & Molten Ring"
         },
         "alt": {
-          "tr": "Gece arenasında zemini kaplayan devasa mor ve turkuaz rün çemberi.",
-          "en": "Giant purple and turquoise rune circle spanning a nocturnal battle arena."
+          "tr": "Karlı dağlarda ejderha formuna bürünerek lav çemberi ve alev nefesi salan kahraman.",
+          "en": "Hero transformed into a dragon breathing fire atop a molten rune ring in the snowy peaks."
         }
       },
       {
-        "full": "img/gameplay/gallery-3.webp",
-        "thumbnail": "img/gameplay/gallery-3-thumb.webp",
+        "full": "img/gameplay/gallery-2026-3.webp",
+        "thumbnail": "img/gameplay/gallery-2026-3-thumb.webp",
         "caption": {
-          "tr": "Karlı Dağlarda Prizmatik Savaş",
-          "en": "Prismatic Combat in the Snowy Peaks"
+          "tr": "Yeraltı Kanalizasyonu — Shadow Hunter",
+          "en": "Undercroft Sewers — Shadow Hunter"
         },
         "alt": {
-          "tr": "Karlı dağ bölgesinde parlak prizmatik büyü halkası içinde çoklu çatışma.",
-          "en": "Multi-enemy battle inside a radiant prismatic spell ring in the snowy mountains."
+          "tr": "Gotik yeraltı kanalizasyon zindanında mor ve kızıl gölge halkalarıyla savaş.",
+          "en": "Combat with violet and crimson shadow rings inside the gothic sewer dungeon."
         }
       },
       {
-        "full": "img/gameplay/gallery-4.webp",
-        "thumbnail": "img/gameplay/gallery-4-thumb.webp",
+        "full": "img/gameplay/gallery-2026-5.webp",
+        "thumbnail": "img/gameplay/gallery-2026-5-thumb.webp",
         "caption": {
-          "tr": "Alevli Gök Kılıcı",
-          "en": "Blazing Sky Blade"
+          "tr": "Hiçlik Diyarı — Voidspine Behemoth Karşılaşması",
+          "en": "Void Realm — Voidspine Behemoth Encounter"
         },
         "alt": {
-          "tr": "Yeşil ovada yere saplanan dev alevli kılıç ve kor dalgaları.",
-          "en": "A giant flaming sword slammed into the ground amid waves of embers."
+          "tr": "Hiçlik arenasında alevli rün dairesi içinde Ejderha Formuyla başdüşman çarpışması.",
+          "en": "Boss battle in Dragon Form surrounded by a blazing rune circle in the Void arena."
         }
       },
       {
-        "full": "img/gameplay/gallery-5.webp",
-        "thumbnail": "img/gameplay/gallery-5-thumb.webp",
+        "full": "img/gameplay/gallery-2026-6.webp",
+        "thumbnail": "img/gameplay/gallery-2026-6-thumb.webp",
         "caption": {
-          "tr": "Meydan Okuma Zindanı",
-          "en": "Challenge Dungeon"
+          "tr": "Karanlık Orman ve Kıyı Geçidi",
+          "en": "Dark Forest & Coastal Portal"
         },
         "alt": {
-          "tr": "Meydan Okuma Zindanı dalgasında yoğun ateş nefesi ve büyü çatışması.",
-          "en": "Intense fire breath and spell combat during a Challenge Dungeon wave."
+          "tr": "Orman bölgesinde parlayan okyanus geçidi önünde prizmatik ışık dalgaları.",
+          "en": "Radiant prismatic waves clashing in front of a glowing coastal portal in the forest."
         }
       },
       {
-        "full": "img/gameplay/gallery-6.webp",
-        "thumbnail": "img/gameplay/gallery-6-thumb.webp",
+        "full": "img/gameplay/gallery-2026-7.webp",
+        "thumbnail": "img/gameplay/gallery-2026-7-thumb.webp",
         "caption": {
-          "tr": "Kıyı Suları ve Batık Enkaz",
-          "en": "Coastal Waters & Sunken Wreckage"
+          "tr": "Kıyı İskelesinde Kızıl Tutulma",
+          "en": "Crimson Eclipse on the Coastal Pier"
         },
         "alt": {
-          "tr": "Batık gemi enkazı çevresinde açık sularda yüzme ve keşif.",
-          "en": "Swimming and exploring open coastal waters beside a sunken ship."
+          "tr": "Kıyı surları ve ateş çanakları arasında yayılan çoklu kızıl gölge halkaları.",
+          "en": "Layered crimson shadow rings expanding beside coastal stonework and burning braziers."
         }
       },
       {
-        "full": "img/gameplay/gallery-7.webp",
-        "thumbnail": "img/gameplay/gallery-7-thumb.webp",
+        "full": "img/gameplay/gallery-2026-8.webp",
+        "thumbnail": "img/gameplay/gallery-2026-8-thumb.webp",
         "caption": {
-          "tr": "Doğanın Dikenli Kapanı",
-          "en": "Nature's Thorny Snare"
+          "tr": "Bastion Büyük Gotik Katedrali",
+          "en": "The Grand Gothic Cathedral of Bastion"
         },
         "alt": {
-          "tr": "Orman yolunda yükselen zümrüt yeşili dikenli sarmaşık kafesi.",
-          "en": "Emerald thorny vine snare erupting along a forest path."
+          "tr": "Altın sütunları, vitray pencereleri, kırmızı halısı ve yanan şamdanlarıyla Bastion Katedrali.",
+          "en": "Bastion Cathedral featuring gilded pillars, stained glass, crimson carpet, and flaming braziers."
         }
       },
       {
-        "full": "img/gameplay/gallery-8.webp",
-        "thumbnail": "img/gameplay/gallery-8-thumb.webp",
+        "full": "img/gameplay/gallery-2026-9.webp",
+        "thumbnail": "img/gameplay/gallery-2026-9-thumb.webp",
         "caption": {
-          "tr": "Kozmik Usturlab ve Yıldız Büyüsü",
-          "en": "Cosmic Astrolabe & Starlight Magic"
+          "tr": "Kıyı Rıhtımı ve Kül Sancağı",
+          "en": "Coastal Dock & Crimson Banner"
         },
         "alt": {
-          "tr": "Karanlık diyarda dönen kozmik usturlab ve göksel büyü halkası.",
-          "en": "Spinning cosmic astrolabe and celestial spell ring in a dark realm."
-        }
-      },
-      {
-        "full": "img/gameplay/gallery-9.webp",
-        "thumbnail": "img/gameplay/gallery-9-thumb.webp",
-        "caption": {
-          "tr": "Hiçlik İstilası Dünya Etkinliği",
-          "en": "Void Incursion World Event"
-        },
-        "alt": {
-          "tr": "Hiçlik İstilası dünya etkinliği uyarısı ve karanlık rün taşları.",
-          "en": "Void Incursion world event alert surrounded by dark runestones."
-        }
-      },
-      {
-        "full": "img/gameplay/gallery-10.webp",
-        "thumbnail": "img/gameplay/gallery-10-thumb.webp",
-        "caption": {
-          "tr": "Yaşayan Dünya ve Kamp Kedileri",
-          "en": "Living World & Camp Cats"
-        },
-        "alt": {
-          "tr": "Çiçekli orman çayırlarında gece kedisi ve huzurlu doğa atmosferi.",
-          "en": "Midnight cat roaming wildflower meadows in a living forest."
-        }
-      },
-      {
-        "full": "img/gameplay/gallery-11.webp",
-        "thumbnail": "img/gameplay/gallery-11-thumb.webp",
-        "caption": {
-          "tr": "Bastion Kasabası ve Hikâye Diyalogları",
-          "en": "Bastion Town & Story Dialogues"
-        },
-        "alt": {
-          "tr": "Bastion kasabası gece atmosferinde Rahip Vane ile hikâye diyaloğu.",
-          "en": "Story dialogue with Priest Vane in the nocturnal Bastion hub."
-        }
-      },
-      {
-        "full": "img/gameplay/gallery-12.webp",
-        "thumbnail": "img/gameplay/gallery-12-thumb.webp",
-        "caption": {
-          "tr": "Yıkıcı Alan Yetenekleri",
-          "en": "Devastating Area Abilities"
-        },
-        "alt": {
-          "tr": "Karanlık bölgede açılan altın alevli alan yeteneği.",
-          "en": "Fiery golden area-of-effect ability unleashed in a shadowed region."
+          "tr": "Gemi enkazı yanındaki ahşap iskelede ateş çanağı ve kızıl sancak önünde şövalye.",
+          "en": "Armored knight standing on a timber dock beside a shipwreck, fire brazier, and crimson banner."
         }
       }
     ]
@@ -277,32 +286,48 @@
       "icon": "⚔️",
       "titleKey": "feat_combat_title",
       "descKey": "feat_combat_desc",
-      "video": "img/gameplay/feat-combat.mp4",
-      "poster": "img/gameplay/feat-combat.webp"
+      "video": "img/gameplay/feat-2026-combat.mp4",
+      "poster": "img/gameplay/feat-2026-combat.webp"
+    },
+    {
+      "id": "shapeshift",
+      "icon": "🐉",
+      "titleKey": "feat_shapeshift_title",
+      "descKey": "feat_shapeshift_desc",
+      "video": "img/gameplay/feat-2026-shapeshift.mp4",
+      "poster": "img/gameplay/feat-2026-shapeshift.webp"
     },
     {
       "id": "synergies",
       "icon": "💎",
       "titleKey": "feat_synergies_title",
       "descKey": "feat_synergies_desc",
-      "video": "img/gameplay/feat-synergies.mp4",
-      "poster": "img/gameplay/feat-synergies.webp"
+      "video": "img/gameplay/feat-2026-synergies.mp4",
+      "poster": "img/gameplay/feat-2026-synergies.webp"
     },
     {
       "id": "bosses",
       "icon": "👑",
       "titleKey": "feat_bosses_title",
       "descKey": "feat_bosses_desc",
-      "video": "img/gameplay/feat-bosses.mp4",
-      "poster": "img/gameplay/feat-bosses.webp"
+      "video": "img/gameplay/feat-2026-bosses.mp4",
+      "poster": "img/gameplay/feat-2026-bosses.webp"
     },
     {
-      "id": "rifts",
-      "icon": "🔮",
-      "titleKey": "feat_rifts_title",
-      "descKey": "feat_rifts_desc",
-      "video": "img/gameplay/feat-occultist.mp4",
-      "poster": "img/gameplay/feat-occultist.webp"
+      "id": "coop",
+      "icon": "🛡️",
+      "titleKey": "feat_coop_title",
+      "descKey": "feat_coop_desc",
+      "video": "img/gameplay/feat-2026-coop.mp4",
+      "poster": "img/gameplay/feat-2026-coop.webp"
+    },
+    {
+      "id": "world",
+      "icon": "🏛️",
+      "titleKey": "feat_world_title",
+      "descKey": "feat_world_desc",
+      "video": "img/gameplay/feat-2026-world.mp4",
+      "poster": "img/gameplay/feat-2026-world.webp"
     }
   ],
   "systemRequirements": {

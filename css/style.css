@@ -2217,3 +2217,580 @@ body::after { content: none; }
         transition: none;
     }
 }
+
+
+/* ==========================================================================
+   2026 Gotik Katedral Yenilemesi — Vitray Altını, Metalik Logo, 6'lı Vitrin,
+   43 Sınıf Arama/Filtre Çubuğu ve Atmosferik Bölüm Dokuları
+   Tüm yeni renk ve boyut değerleri :root üzerinden yönetilir.
+   ========================================================================== */
+:root {
+    --gothic-gold: #e6b85c;
+    --gothic-gold-bright: #f8d98c;
+    --gothic-gold-deep: #9a6b22;
+    --gothic-gold-soft: rgba(230, 184, 92, 0.14);
+    --gothic-gold-border: rgba(230, 184, 92, 0.42);
+    --gothic-gold-glow: rgba(230, 184, 92, 0.34);
+    --gothic-panel: rgba(16, 6, 8, 0.86);
+    --gothic-panel-deep: rgba(10, 4, 5, 0.92);
+    --gothic-hero-vignette-left: rgba(7, 2, 3, 0.92);
+    --gothic-hero-vignette-mid: rgba(10, 3, 5, 0.56);
+    --gothic-hero-vignette-right: rgba(8, 3, 4, 0.22);
+    --gothic-shadow-heavy: rgba(0, 0, 0, 0.72);
+    --gothic-amber-glow: rgba(245, 158, 11, 0.16);
+}
+
+/* Erişilebilir ekran okuyucu başlığı */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Üst marka ikonu: yapay ton kaydırma yerine doğal + sıcak altın/kızıl çerçeve */
+#brand-logo {
+    filter: drop-shadow(0 0 8px var(--gothic-gold-glow));
+    border: 1px solid var(--gothic-gold-border);
+}
+
+/* Hero Yenileme: 2026 Katedral & Metalik Logo + Fragman + 4'lü Vitrin Şeridi */
+html {
+    overflow-x: clip;
+}
+
+.hero-section {
+    flex-direction: column;
+    justify-content: center;
+    gap: 44px;
+    padding: calc(var(--header-height) + 74px) 0 64px 0;
+}
+
+.hero-backdrop img {
+    object-position: 62% center;
+    opacity: 0.98;
+    filter: saturate(1.06) contrast(1.06);
+}
+
+.hero-overlay {
+    background:
+        linear-gradient(90deg, var(--gothic-hero-vignette-left) 0%, var(--gothic-hero-vignette-mid) 48%, var(--gothic-hero-vignette-right) 100%),
+        linear-gradient(180deg, rgba(8, 3, 4, 0.45) 0%, transparent 22%, transparent 72%, var(--bg-primary) 100%);
+}
+
+.hero-layout {
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+    gap: 48px;
+    align-items: center;
+}
+
+.hero-content,
+.trailer-card {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.hero-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--gothic-gold-bright);
+    letter-spacing: 1.9px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+    padding: 6px 14px;
+    background: var(--gothic-gold-soft);
+    border: 1px solid var(--gothic-gold-border);
+    border-radius: 999px;
+    backdrop-filter: blur(8px);
+    max-width: 100%;
+    line-height: 1.4;
+}
+
+.hero-brand-lockup {
+    margin-bottom: 20px;
+}
+
+.hero-logo-img {
+    width: min(460px, 100%);
+    height: auto;
+    filter:
+        drop-shadow(0 12px 28px var(--gothic-shadow-heavy))
+        drop-shadow(0 0 26px rgba(220, 38, 38, 0.28));
+}
+
+.hero-description {
+    color: #d6d3d1;
+    max-width: 540px;
+    margin-bottom: 28px;
+    text-shadow: 0 2px 10px var(--gothic-shadow-heavy);
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.hero-actions .btn {
+    padding: 11px 14px;
+    font-family: var(--font-heading);
+    font-size: 0.72rem;
+    letter-spacing: 0.45px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+/* Gotik Altın Demo Butonu */
+.btn-gold {
+    background: linear-gradient(135deg, rgba(154, 107, 34, 0.36), rgba(24, 12, 6, 0.92));
+    color: var(--gothic-gold-bright);
+    border: 1px solid var(--gothic-gold-border);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.45), inset 0 0 18px var(--gothic-gold-soft);
+    backdrop-filter: blur(8px);
+}
+
+.btn-gold:hover {
+    background: linear-gradient(135deg, var(--gothic-gold-deep), #6b4512);
+    border-color: var(--gothic-gold-bright);
+    color: #fff;
+    box-shadow: 0 6px 26px var(--gothic-gold-glow);
+    transform: translateY(-2px);
+}
+
+/* 2026 Fragman Vitrin Kartı */
+.trailer-card {
+    position: relative;
+    border: 1px solid var(--gothic-gold-border);
+    background: linear-gradient(180deg, rgba(22, 9, 11, 0.9), rgba(10, 4, 6, 0.94));
+    padding: 12px;
+    border-radius: var(--border-radius-md);
+    box-shadow:
+        0 30px 80px var(--gothic-shadow-heavy),
+        0 0 36px rgba(230, 184, 92, 0.14);
+    backdrop-filter: blur(12px);
+}
+
+.trailer-card-top {
+    color: var(--gothic-gold-bright);
+    letter-spacing: 2px;
+}
+
+.trailer-trigger {
+    border-radius: var(--border-radius-sm);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.trailer-trigger img {
+    opacity: 0.92;
+}
+
+.play-orbit {
+    width: 76px;
+    height: 76px;
+    border: 2px solid var(--gothic-gold-bright);
+    background: rgba(12, 4, 6, 0.72);
+    box-shadow: 0 0 32px var(--gothic-gold-glow), inset 0 0 16px rgba(230, 184, 92, 0.22);
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal), background var(--transition-normal);
+}
+
+.trailer-trigger:hover .play-orbit {
+    transform: scale(1.1);
+    background: rgba(220, 38, 38, 0.75);
+    border-color: #ffffff;
+    box-shadow: 0 0 42px rgba(239, 68, 68, 0.75);
+}
+
+.trailer-dot {
+    background: var(--gothic-gold-bright);
+    box-shadow: 0 0 12px var(--gothic-gold);
+}
+
+/* Hero Altı 4'lü Oyun Özet Şeridi */
+.hero-highlights-wrap {
+    position: relative;
+    z-index: 3;
+}
+
+.hero-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    padding: 18px 22px;
+    background: linear-gradient(90deg, rgba(16, 6, 8, 0.88), rgba(24, 10, 12, 0.84), rgba(16, 6, 8, 0.88));
+    border: 1px solid var(--gothic-gold-border);
+    border-radius: var(--border-radius-md);
+    box-shadow: 0 18px 46px var(--gothic-shadow-heavy), inset 0 0 24px rgba(230, 184, 92, 0.06);
+    backdrop-filter: blur(12px);
+}
+
+.hero-highlight-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 4px;
+    padding: 4px 8px;
+    position: relative;
+}
+
+.hero-highlight-item + .hero-highlight-item::before {
+    content: '';
+    position: absolute;
+    left: -8px;
+    top: 15%;
+    bottom: 15%;
+    width: 1px;
+    background: linear-gradient(180deg, transparent, var(--gothic-gold-border), transparent);
+}
+
+.hero-highlight-value {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: var(--gothic-gold-bright);
+    text-shadow: 0 0 18px var(--gothic-gold-glow);
+}
+
+.hero-highlight-label {
+    font-size: 0.78rem;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+/* Bölüm başlığı altın-kızıl aksan uyumu */
+.section-kicker {
+    color: var(--gothic-gold-bright);
+}
+
+.section-title::before {
+    background: var(--gothic-gold-bright);
+    box-shadow: 0 0 12px var(--gothic-gold);
+}
+
+.section-title::after {
+    background: linear-gradient(90deg, transparent, var(--gothic-gold), var(--accent-purple-glow), transparent);
+}
+
+/* 6 Kartlı Temel Özellikler Izgarası (3x2 Dengeli Vitrin) */
+.features-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.feature-card {
+    background: var(--gothic-panel);
+    border: 1px solid rgba(230, 184, 92, 0.22);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+.feature-card:hover {
+    border-color: var(--gothic-gold-border);
+    box-shadow: 0 16px 42px rgba(220, 38, 38, 0.26), 0 0 24px rgba(230, 184, 92, 0.16);
+}
+
+.feature-content {
+    padding: 20px;
+}
+
+.feature-title {
+    font-size: 1.08rem;
+    line-height: 1.3;
+}
+
+.feature-desc {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Galeri: 8 görsel için dengeli 2x4 sinematik ızgara ve altın çerçeve parıltısı */
+.gameplay-gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.gallery-card {
+    border-color: rgba(230, 184, 92, 0.2);
+}
+
+.gallery-card:hover {
+    border-color: var(--gothic-gold-bright);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.6), 0 0 24px var(--gothic-gold-glow);
+}
+
+/* 43 Sınıf İçin Arama + Rol Filtre Çubuğu ve Demo Rozeti */
+.class-toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding: 20px 22px;
+    background: var(--gothic-panel);
+    border: 1px solid rgba(230, 184, 92, 0.25);
+    border-radius: var(--border-radius-md);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.class-search-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.class-search-input {
+    flex: 1 1 280px;
+    max-width: 440px;
+    padding: 11px 16px;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--border-subtle);
+    background: var(--gothic-panel-deep);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.class-search-input::placeholder {
+    color: var(--text-muted);
+}
+
+.class-search-input:focus {
+    outline: none;
+    border-color: var(--gothic-gold-bright);
+    box-shadow: 0 0 0 3px var(--gothic-gold-soft);
+}
+
+.class-count-meta {
+    font-size: 0.82rem;
+    color: var(--gothic-gold-bright);
+    font-weight: 600;
+    letter-spacing: 0.4px;
+}
+
+.class-filter-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.class-filter-btn {
+    appearance: none;
+    cursor: pointer;
+    padding: 7px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--text-secondary);
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    transition: all var(--transition-fast);
+}
+
+.class-filter-btn:hover {
+    color: var(--text-primary);
+    border-color: var(--gothic-gold-border);
+    background: var(--gothic-gold-soft);
+}
+
+.class-filter-btn.active {
+    background: linear-gradient(135deg, var(--accent-purple), var(--accent-purple-dark));
+    border-color: var(--accent-purple-glow);
+    color: #ffffff;
+    box-shadow: 0 0 16px rgba(220, 38, 38, 0.45);
+}
+
+.class-filter-btn.is-demo-filter {
+    border-color: var(--gothic-gold-border);
+    color: var(--gothic-gold-bright);
+}
+
+.class-filter-btn.is-demo-filter.active {
+    background: linear-gradient(135deg, var(--gothic-gold-deep), #6b4512);
+    border-color: var(--gothic-gold-bright);
+    color: #ffffff;
+    box-shadow: 0 0 18px var(--gothic-gold-glow);
+}
+
+.class-badges-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.class-demo-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--gothic-gold-soft);
+    border: 1px solid var(--gothic-gold-border);
+    color: var(--gothic-gold-bright);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+}
+
+.class-empty-card {
+    padding: 48px 24px;
+    text-align: center;
+    background: var(--gothic-panel);
+    border: 1px dashed var(--gothic-gold-border);
+    border-radius: var(--border-radius-md);
+    color: var(--text-secondary);
+}
+
+/* Hikâye Kartı: Arka Planda Melek Vitrayı Dokusu + Altın Çerçeve */
+.lore-card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--gothic-gold-border);
+    box-shadow: 0 18px 52px var(--gothic-shadow-heavy), inset 0 0 42px rgba(230, 184, 92, 0.08);
+}
+
+.lore-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--lore-bg-image, none) center / cover no-repeat;
+    opacity: 0.2;
+    filter: saturate(0.85) contrast(1.08);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.lore-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+.lore-quote {
+    color: var(--gothic-gold-bright);
+    border-color: var(--gothic-gold-border);
+    background: rgba(14, 6, 7, 0.76);
+}
+
+/* Steam CTA Şeridi: Arka Planda Mavi Hiçlik Portalı Sinematik Dokusu */
+.steam-cta-banner {
+    position: relative;
+    overflow: hidden;
+    border-top: 1px solid var(--gothic-gold-border);
+    border-bottom: 1px solid var(--gothic-gold-border);
+    background: var(--gothic-panel-deep);
+}
+
+.steam-cta-banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--cta-bg-image, none) center 35% / cover no-repeat;
+    opacity: 0.28;
+    filter: saturate(1.05);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.steam-cta-banner::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(8, 3, 4, 0.94) 0%, rgba(16, 6, 10, 0.72) 52%, rgba(8, 3, 4, 0.92) 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.cta-banner-inner {
+    position: relative;
+    z-index: 2;
+}
+
+/* Responsive Uyum */
+@media (max-width: 1100px) {
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .hero-section {
+        padding: calc(var(--header-height) + 48px) 0 54px 0;
+        gap: 28px;
+    }
+
+    .hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .hero-logo-img {
+        width: min(360px, 100%);
+    }
+
+    .hero-actions .btn {
+        white-space: normal;
+        text-align: center;
+    }
+
+    .hero-highlights {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .hero-highlight-item + .hero-highlight-item::before {
+        left: 18%;
+        right: 18%;
+        top: -7px;
+        bottom: auto;
+        width: auto;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--gothic-gold-border), transparent);
+    }
+
+    .gameplay-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .hero-kicker {
+        font-size: 0.62rem;
+        letter-spacing: 1.1px;
+        padding: 5px 11px;
+    }
+
+    .hero-highlights {
+        padding: 14px 12px;
+    }
+
+    .hero-highlight-value {
+        font-size: 1.45rem;
+    }
+
+    .class-toolbar {
+        padding: 16px 14px;
+    }
+}

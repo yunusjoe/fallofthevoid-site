@@ -24,24 +24,116 @@
     "en": "Darkness Falls, The Void Arises"
   },
   "hero_description": {
-    "tr": "Fall of the Void; baş döndürücü yakın dövüş ve büyü çatışmalarını derin sınıf ustalığı, kader değiştiren efsanevi silahlar ve rün işlemeciliğiyle harmanlayan karanlık fantezi bir aksiyon rol yapma oyunudur. Ölümcül zindanlara inin, kadim başdüşmanları avlayın ve Hiçlik'e hükmedin.",
-    "en": "Fall of the Void is a dark fantasy action RPG blending relentless hack-and-slash combat with deep class mastery, build-defining mythic weapons, and arcane rune crafting. Descend into treacherous dungeons, vanquish multi-phase bosses, and bend the power of the Void to your will."
+    "tr": "Fall of the Void; 43 benzersiz sınıf, çevrimiçi eşli oyun ve düello, sınıfa özel efsanevi silahlar ve rün işlemeciliğiyle karanlık fantezi bir aksiyon rol yapma oyunudur. Gotik zindanlara inin, çok aşamalı başdüşmanları avlayın ve Hiçlik'e hükmedin.",
+    "en": "Fall of the Void is a dark fantasy action RPG featuring 43 distinct classes, online co-op and duels, build-defining mythic weapons, and arcane rune crafting. Descend into gothic dungeons, vanquish multi-phase bosses, and bend the Void to your will."
   },
   "hero_cta_characters": {
-    "tr": "Sınıfları Keşfet",
-    "en": "Explore Classes"
+    "tr": "43 Sınıfı Keşfet",
+    "en": "Explore 43 Classes"
   },
   "hero_cta_patches": {
     "tr": "Son Güncellemeler",
     "en": "Latest Updates"
+  },
+  "highlight_classes": {
+    "tr": "Oynanabilir Sınıf",
+    "en": "Playable Classes"
+  },
+  "highlight_coop_val": {
+    "tr": "Eşli",
+    "en": "Co-op"
+  },
+  "highlight_coop": {
+    "tr": "Tek Oyunculu ve Çevrimiçi",
+    "en": "Solo & Online Multiplayer"
+  },
+  "highlight_languages": {
+    "tr": "Dil Desteği",
+    "en": "Supported Languages"
   },
   "characters_title": {
     "tr": "Oynanabilir Sınıflar",
     "en": "Playable Classes"
   },
   "characters_subtitle": {
-    "tr": "Hiçliğin karanlığına meydan okuyan, her biri benzersiz yetenek setine ve dövüş tarzına sahip sınıflar.",
-    "en": "Classes defying the darkness of the void, each wielding a unique skillset and combat mastery."
+    "tr": "Hiçliğin karanlığına meydan okuyan, her biri benzersiz yetenek setine ve dövüş tarzına sahip 43 oynanabilir sınıf.",
+    "en": "43 playable classes defying the darkness of the Void, each wielding a unique ability kit and combat mastery."
+  },
+  "class_search_placeholder": {
+    "tr": "Sınıf veya yetenek ara...",
+    "en": "Search classes or skills..."
+  },
+  "class_search_aria": {
+    "tr": "Sınıf ara",
+    "en": "Search classes"
+  },
+  "class_count_label": {
+    "tr": "{shown} / {total} sınıf gösteriliyor",
+    "en": "Showing {shown} of {total} classes"
+  },
+  "class_empty_state": {
+    "tr": "Aramanızla eşleşen sınıf bulunamadı. Filtreyi temizleyip tekrar deneyin.",
+    "en": "No classes match your filter. Clear your search and try again."
+  },
+  "class_demo_badge": {
+    "tr": "Demoda Oynanabilir",
+    "en": "Playable in Demo"
+  },
+  "filter_all": {
+    "tr": "Tümü",
+    "en": "All"
+  },
+  "filter_demo": {
+    "tr": "Ücretsiz Demo",
+    "en": "Free Demo"
+  },
+  "filter_melee": {
+    "tr": "Yakın Dövüş",
+    "en": "Melee"
+  },
+  "filter_ranged": {
+    "tr": "Menzilli",
+    "en": "Ranged"
+  },
+  "filter_caster": {
+    "tr": "Büyücü",
+    "en": "Caster"
+  },
+  "filter_bruiser": {
+    "tr": "Dövüşçü",
+    "en": "Bruiser"
+  },
+  "filter_assassin": {
+    "tr": "Suikastçı",
+    "en": "Assassin"
+  },
+  "filter_hybrid": {
+    "tr": "Hibrit",
+    "en": "Hybrid"
+  },
+  "role_melee": {
+    "tr": "Yakın Dövüş",
+    "en": "Melee"
+  },
+  "role_ranged": {
+    "tr": "Menzilli",
+    "en": "Ranged"
+  },
+  "role_caster": {
+    "tr": "Büyücü",
+    "en": "Caster"
+  },
+  "role_bruiser": {
+    "tr": "Dövüşçü",
+    "en": "Bruiser"
+  },
+  "role_assassin": {
+    "tr": "Suikastçı",
+    "en": "Assassin"
+  },
+  "role_hybrid": {
+    "tr": "Hibrit",
+    "en": "Hybrid"
   },
   "skills_title": {
     "tr": "Yetenek Seti",
@@ -124,8 +216,8 @@
     "en": "Bonus Cooldown Red."
   },
   "class_badge": {
-    "tr": "Oynanabilir sınıf",
-    "en": "Playable class"
+    "tr": "Oynanabilir Sınıf",
+    "en": "Playable Class"
   },
   "active_skill_label": {
     "tr": "Aktif Yetenek",
@@ -144,44 +236,44 @@
     "en": "Gameplay"
   },
   "hero_kicker": {
-    "tr": "TEK OYUNCULU · KARANLIK FANTEZİ AKSİYON ROL YAPMA",
-    "en": "SINGLE PLAYER · DARK FANTASY ARPG"
+    "tr": "TEK OYUNCULU VE ÇEVRİMİÇİ EŞLİ · KARANLIK FANTEZİ",
+    "en": "SINGLE-PLAYER & ONLINE CO-OP · DARK FANTASY ARPG"
   },
   "steam_wishlist": {
-    "tr": "Steam’de istek listene ekle",
+    "tr": "Steam’de İstek Listene Ekle",
     "en": "Wishlist on Steam"
   },
   "steam_demo": {
-    "tr": "Ücretsiz demoyu oyna",
-    "en": "Play the free demo"
+    "tr": "Ücretsiz Demoyu Oyna",
+    "en": "Play Free Demo"
   },
   "hero_explore": {
     "tr": "Sınıfını seç. Hiçliğe meydan oku. ↓",
     "en": "Choose your class. Defy the Void. ↓"
   },
   "trailer_eyebrow": {
-    "tr": "HİÇLİĞE BİR BAKIŞ",
-    "en": "A GLIMPSE INTO THE VOID"
+    "tr": "2026 RESMİ FRAGMAN",
+    "en": "2026 OFFICIAL TRAILER"
   },
   "trailer_watch": {
     "tr": "Fragmanı izle",
     "en": "Watch the trailer"
   },
   "trailer_caption": {
-    "tr": "Oyundan gerçek görüntüler",
-    "en": "Captured in game"
+    "tr": "Oyun içi gerçek görüntüler · 1080p",
+    "en": "Captured in-game · 1080p"
   },
   "gallery_eyebrow": {
     "tr": "SAVAŞIN İÇİNDEN",
     "en": "IN THE THICK OF BATTLE"
   },
   "gallery_title": {
-    "tr": "Hiçliği keşfet",
+    "tr": "Hiçliği Keşfet",
     "en": "Discover the Void"
   },
   "gallery_subtitle": {
-    "tr": "Karanlık diyarlar, yıkıcı yetenekler ve kendi yolunu çizeceğin savaşlar.",
-    "en": "Dark realms, devastating abilities, and battles that shape your own path."
+    "tr": "Gotik katedraller, karanlık zindanlar, yıkıcı yetenekler ve kendi yolunu çizeceğin savaşlar.",
+    "en": "Gothic cathedrals, perilous dungeons, devastating abilities, and battles that shape your own path."
   },
   "media_close": {
     "tr": "Kapat ×",
@@ -200,8 +292,8 @@
     "en": "Enlarge image"
   },
   "media_video_title": {
-    "tr": "Fall of the Void — Oynanış Tanıtımı",
-    "en": "Fall of the Void — Gameplay Showcase"
+    "tr": "Fall of the Void — 2026 Oynanış Fragmanı",
+    "en": "Fall of the Void — 2026 Gameplay Trailer"
   },
   "media_error": {
     "tr": "Video yüklenemedi. Bağlantını kontrol edip yeniden dene.",
@@ -240,36 +332,52 @@
     "en": "Fight to survive in the depths of the Void, combine your powers, and push the limits."
   },
   "feat_combat_title": {
-    "tr": "Baş Döndürücü Yakın Dövüş ve Büyü Çatışmaları",
-    "en": "High-Octane, Fluid ARPG Combat"
+    "tr": "Baş Döndürücü Yakın Dövüş ve Büyü",
+    "en": "High-Octane ARPG Combat"
   },
   "feat_combat_desc": {
-    "tr": "Hareket halindeyken kesintisiz yetenek kullanımı, anlık kaçınma atılımları, akıcı kombo geçişleri ve ekranı temizleyen büyü uyumlarıyla saf aksiyon tatminini deneyimleyin.",
-    "en": "Experience responsive movement, seamless cast-on-the-move mechanics, iframe dashes, and screen-clearing spell combinations built for pure hack-and-slash satisfaction."
+    "tr": "Koşarken kesintisiz yetenek kullanımı, anlık kaçınma atılımları, akıcı kombolar ve ekranı temizleyen büyü patlamalarıyla saf aksiyon tatminini yaşayın.",
+    "en": "Experience cast-on-the-move responsiveness, seamless dashes, fluid combos, and screen-clearing spell eruptions crafted for pure hack-and-slash action."
+  },
+  "feat_shapeshift_title": {
+    "tr": "43 Sınıf ve Yıkıcı Form Dönüşümleri",
+    "en": "43 Classes & Form Transformations"
+  },
+  "feat_shapeshift_desc": {
+    "tr": "Ejderha Formuna yükselen Dragonlord'dan dört elementli Sorcerer'a, ikiz arbaletli Shadow Hunter'dan kılıç dansçısı Blade Dancer'a kadar 43 özgün sınıf.",
+    "en": "Master 43 distinct classes ranging from Dragonlord's Dragon Form and four-element Sorcerer to dual-crossbow Shadow Hunter and Blade Dancer."
   },
   "feat_synergies_title": {
-    "tr": "Sınıfa Özel Efsanevi Silahlar ve Dizilim Çeşitliliği",
-    "en": "Build-Defining Mythic Weapons & Synergies"
+    "tr": "Efsanevi Silahlar, Kodeks ve Rünler",
+    "en": "Mythic Weapons, Codex & Void Runes"
   },
   "feat_synergies_desc": {
-    "tr": "Sıradan nitelik artışlarının ötesine geçin! Yeteneklerinizin çalışma biçimini baştan aşağı değiştiren Sınıfa Özel Efsanevi Silahlar ve Eşsiz Zırhlar kuşanarak durdurulamaz savaş dizilimleri oluşturun.",
-    "en": "Go far beyond simple stat boosts! Equip Class-Specific Mythic Weapons and Unique Gear that fundamentally transform how your abilities behave and forge unstoppable synergies."
+    "tr": "Yeteneklerinizin çalışma biçimini kökten değiştiren Sınıfa Özel Efsanevi Silahlar, yıldızlı özellikler, Güç Kodeksi ve Hiçlik Rünleriyle sınırları aşın.",
+    "en": "Forge unstoppable builds with Class-Specific Mythic Weapons, starred affixes, Codex of Power imprinting, and explosive Void Runes."
   },
   "feat_bosses_title": {
-    "tr": "Çok Aşamalı Acımasız Başdüşman Karşılaşmaları",
-    "en": "Brutal Multi-Phase Boss Encounters"
+    "tr": "Çok Aşamalı Acımasız Başdüşmanlar",
+    "en": "Brutal Multi-Phase Bosses"
   },
   "feat_bosses_desc": {
-    "tr": "Kadim koruyucuları uyandırın; reflekslerinizi, konum alma becerinizi ve karakter gücünüzü son sınırına kadar sınayan çok aşamalı Hiçlik devleriyle yüzleşin.",
-    "en": "Awaken ancient guardians and face multi-phase Void monstrosities that test your reflexes, positioning, and build power to the absolute limit."
+    "tr": "Vharok, SkarVex ve Voidspine Behemoth gibi kadim koruyucuları uyandırın; konum alma ve reflekslerinizi sonuna kadar sınayan savaşlara girin.",
+    "en": "Awaken ancient guardians like Vharok, SkarVex, and Voidspine Behemoth in multi-phase encounters that push positioning and build mastery to the limit."
   },
-  "feat_rifts_title": {
-    "tr": "Efsuncu, Güç Kodeksi ve Rün İşlemeciliği",
-    "en": "Occultist, Codex of Power & Voidrunes"
+  "feat_coop_title": {
+    "tr": "Çevrimiçi Eşli Oyun ve Düellolar",
+    "en": "Online Co-op & Player Duels"
   },
-  "feat_rifts_desc": {
-    "tr": "Efsanevi eşyaların güçlerini Güç Kodeksinize çıkarın, dilediğiniz ekipmana kalıcı olarak işleyin ve Hiçlik Rünleri ile vuruş anında yıkıcı patlamalar tetikleyin.",
-    "en": "Extract legendary powers into your Codex of Power, imprint them onto your favored gear at the Occultist, and socket Void Runes to trigger devastating eruptions."
+  "feat_coop_desc": {
+    "tr": "Arkadaşlarınızla Steam üzerinden eşli zindanlara ve Kül Katedrali'ne dalın, düellolarda boy ölçüşün ve omuz omuza ganimet avlayın.",
+    "en": "Team up over Steam co-op to conquer dungeons and the Ashen Cathedral, challenge friends in duels, and hunt legendary loot side by side."
+  },
+  "feat_world_title": {
+    "tr": "5 Gotik Bölge ve 20 Dil Desteği",
+    "en": "5 Gothic Regions & 20 Languages"
+  },
+  "feat_world_desc": {
+    "tr": "Bastion Katedrali'nden Yeraltı Kanalizasyonu'na, Karlı Dağlar'dan Kıyı İskelesi ve Hiçlik Diyarı'na uzanan canlı dünyayı 20 dilde keşfedin.",
+    "en": "Explore Bastion Cathedral, the Undercroft Sewers, Snowy Peaks, the Dark Coast, and the Void Realm with full localization across 20 languages."
   },
   "lore_eyebrow": {
     "tr": "KADİM GEÇMİŞ",
@@ -280,24 +388,24 @@
     "en": "When Reality Shattered"
   },
   "lore_p1": {
-    "tr": "Boşluk gerçekliği paramparça ettiğinde, kadim kötülükler yeryüzünün altında uyandı.",
-    "en": "When the Void shattered reality, ancient abominations stirred beneath the surface."
+    "tr": "Boşluk gerçekliği paramparça ettiğinde, kadim kötülükler Bastion surlarının ve yeryüzünün altında uyandı.",
+    "en": "When the Void shattered reality, ancient abominations stirred beneath the walls of Bastion and the earth itself."
   },
   "lore_p2": {
-    "tr": "Göksel ve gizemli enerjilerle donatılmış uyanmış bir şampiyon olarak, mutlak yok oluşa karşı duran son savunma hattısınız.",
-    "en": "As an awakened champion bound to celestial and arcane energies, you stand as the final barrier against total annihilation."
+    "tr": "Göksel ve gizemli enerjilerle donatılmış uyanmış bir şampiyon olarak, ister tek başınıza ister yoldaşlarınızla omuz omuza mutlak yok oluşa karşı duran son savunma hattısınız.",
+    "en": "As an awakened champion bound to celestial and arcane energies, stand alone or alongside allies as the final barrier against total annihilation."
   },
   "lore_quote": {
     "tr": "«Yozlaşmayı temizleyecek misiniz, yoksa hiçliğin ezici gücünü kendi lehinize mi kullanacaksınız?»",
-    "en": "\"Will you cleanse the corruption, or wield the void's overwhelming might?\""
+    "en": "\"Will you cleanse the corruption, or wield the Void's overwhelming might?\""
   },
   "cta_banner_title": {
     "tr": "Hiçliğe Adım Atmaya Hazır mısınız?",
     "en": "Ready to Defy the Void?"
   },
   "cta_banner_subtitle": {
-    "tr": "Karanlık çöküyor, kadim güçler uyanıyor. Gelişmeleri kaçırmamak için hemen Steam üzerinden istek listenize ekleyin.",
-    "en": "Darkness falls, ancient powers awaken. Add Fall of the Void to your Steam wishlist today."
+    "tr": "Ücretsiz demoyu hemen Steam'den deneyin ve tam sürüm yolculuğunu kaçırmamak için istek listenize ekleyin.",
+    "en": "Try the free demo on Steam today and add Fall of the Void to your wishlist so you never miss a milestone."
   },
   "cta_banner_wishlist": {
     "tr": "Steam’de İstek Listesine Ekle",
@@ -356,7 +464,7 @@
     "en": "Additional Notes"
   },
   "req_notes_val": {
-    "tr": "Katı hal sürücüsü (SSD) önerilir",
+    "tr": "Katı hal sürücüsü önerilir",
     "en": "SSD recommended"
   },
   "patch_latest": {
